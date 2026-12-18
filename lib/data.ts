@@ -3,11 +3,17 @@ export interface Project {
   name: string;
   tagline: string;
   description: string;
+  highlights: string[];
+  platforms: string[];
   stack: string[];
   link?: string;
+  /** Visual treatment for the case-study panel */
+  theme: { bg: string; fg: string; pattern: "rings" | "eleko" | "zigzag" | "sun" | "lattice" };
 }
 
 export interface Job {
+  current?: boolean;
+  type: string;
   title: string;
   company: string;
   dates: string;
@@ -19,56 +25,90 @@ export interface SkillGroup {
   items: string[];
 }
 
-// Static fallback content, sourced from Andrew's résumé.
+// Content sourced from Andrew's CV.
 // Swap for a Sanity query (see sanity/lib/client.ts) once the
 // `project` documents are populated in the Sanity Studio.
 export const projects: Project[] = [
   {
     slug: "hemera",
     name: "Hemera",
-    tagline: "Everyday-Services Platform",
+    tagline: "Everyday-services platform",
     description:
-      "Two React Native mobile apps — a customer app and a vendor app for restaurants and laundries — plus a web admin dashboard, all on one Supabase backend. Customers order food, book laundry pickups, subscribe to weekly meal plans, shop products and pay from an in-app wallet funded through Flutterwave. Vendors get real-time order intake, status updates and short-video meal promotion; admins manage orders, pricing, payments, withdrawals and user accounts from one place.",
+      "Food, laundry, meal plans and shopping in one place — two React Native apps and a web admin, all running on a single Supabase backend.",
+    highlights: [
+      "Customer app: food ordering, laundry pickup booking, weekly meal-plan subscriptions, product shopping and an in-app wallet funded through Flutterwave.",
+      "Vendor app for restaurants and laundries: real-time order intake, status updates and short-video meal promotion.",
+      "Web admin: orders, pricing, payments, withdrawals and user accounts, managed from one place.",
+    ],
+    platforms: ["Customer app", "Vendor app", "Web admin"],
     stack: ["React Native (Expo)", "TypeScript", "Supabase", "Flutterwave"],
+    theme: { bg: "#B5532E", fg: "#F5F0E6", pattern: "sun" },
   },
   {
     slug: "clune",
     name: "Clune",
-    tagline: "Fintech & Vehicle Commerce",
+    tagline: "Fintech & vehicle commerce",
     description:
-      "Sole engineer: designed, built, released and maintained the buyer mobile app, admin dashboard and backend API. Built installment financing (Flex Pay) and outright purchase (Buy Now) flows, KYC verification and real-time order tracking.",
+      "Buy a tricycle or e-bike outright or on installments. I was the sole engineer — designed, built, released and maintained the buyer app, admin dashboard and backend API.",
+    highlights: [
+      "Flex Pay installment financing and Buy Now outright purchase, on one canonical payment-status lifecycle.",
+      "Paystack and in-app wallet payments, Dojah KYC verification and real-time order tracking.",
+      "Admin panel with role-based access control across 10+ admin roles.",
+    ],
+    platforms: ["Buyer app", "Admin panel", "REST API"],
     stack: ["React Native (Expo)", "React", "TypeScript", "Node.js", "Express", "PostgreSQL", "Paystack"],
+    theme: { bg: "#1C2752", fg: "#F5F0E6", pattern: "rings" },
   },
   {
     slug: "movana",
     name: "Movana",
-    tagline: "Logistics & Delivery Platform",
+    tagline: "Logistics & delivery platform",
     description:
-      "Built the React Native rider app — dashboard, delivery details, proof of delivery and location-based features — and the NestJS/TypeScript backend on PostgreSQL and Prisma, with real-time delivery tracking over Socket.IO.",
+      "A rider app and real-time backend that keep deliveries moving — and keep everyone informed of where the package is.",
+    highlights: [
+      "React Native rider app: dashboard, delivery details, proof of delivery and location-based features.",
+      "NestJS/TypeScript backend on PostgreSQL and Prisma, with real-time delivery tracking over Socket.IO.",
+    ],
+    platforms: ["Rider app", "Real-time API"],
     stack: ["NestJS", "React Native (Expo)", "PostgreSQL", "Prisma", "Socket.IO"],
+    theme: { bg: "#0E7A45", fg: "#F5F0E6", pattern: "zigzag" },
   },
   {
     slug: "edamaa",
     name: "Edamaa",
-    tagline: "Educational Tutoring Platform",
+    tagline: "Educational tutoring platform",
     description:
-      "Built the responsive frontend for video lessons, timestamped in-video Q&A, topic discussions, live Q&A and livestreaming.",
+      "Video lessons where students can ask a question at the exact second they get stuck — and get answers from verified tutors.",
+    highlights: [
+      "Responsive frontend for video lessons, timestamped in-video Q&A and topic discussions.",
+      "Live Q&A and livestreaming, with smooth Framer Motion transitions.",
+    ],
+    platforms: ["Web app"],
     stack: ["TypeScript", "React", "Tailwind CSS", "Framer Motion"],
     link: "https://edamaa.vercel.app/",
+    theme: { bg: "#D99A1E", fg: "#15120E", pattern: "eleko" },
   },
   {
     slug: "hurkify",
-    name: "Hurkify Technology Limited",
-    tagline: "Corporate Website",
+    name: "Hurkify Technology",
+    tagline: "Corporate website",
     description:
-      "CMS-driven corporate site built with Sanity and Framer Motion animations, with a validated contact form (React Hook Form + Zod) that sends email through Resend.",
+      "A CMS-driven company website the team can update without touching code, with a contact form that actually delivers.",
+    highlights: [
+      "Content managed in Sanity CMS, with Framer Motion animations.",
+      "Validated contact form (React Hook Form + Zod) that sends email through Resend.",
+    ],
+    platforms: ["Website", "CMS"],
     stack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Sanity CMS"],
     link: "https://hurkifytechologylimited.com",
+    theme: { bg: "#15120E", fg: "#F5F0E6", pattern: "lattice" },
   },
 ];
 
 export const jobs: Job[] = [
   {
+    current: true,
+    type: "Full-time",
     title: "Software Engineer",
     company: "Salesplat",
     dates: "Sep 2026 – Present",
@@ -79,6 +119,7 @@ export const jobs: Job[] = [
     ],
   },
   {
+    type: "Contract",
     title: "Mobile Application Developer (Sole Full-Stack Engineer)",
     company: "Aurelius Ltd (Silver Group)",
     dates: "May 2026 – Nov 2026",
@@ -92,6 +133,7 @@ export const jobs: Job[] = [
     ],
   },
   {
+    type: "Internship · Part-time",
     title: "Software Engineer Intern",
     company: "Crediometer",
     dates: "Apr 2026 – Oct 2026",
@@ -101,6 +143,7 @@ export const jobs: Job[] = [
     ],
   },
   {
+    type: "Part-time · Remote",
     title: "Frontend Developer",
     company: "Hurkify Technology Limited",
     dates: "Dec 2025 – Sep 2026",

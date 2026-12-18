@@ -1,60 +1,99 @@
-"use client";
-
-import { motion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
-import { Card } from "@/components/ui/card";
-import { Badge } from "@/components/ui/badge";
+import { Adire } from "@/components/Adire";
+import { Reveal } from "@/components/Reveal";
+import { SectionHeading } from "@/components/SectionHeading";
 import { projects } from "@/lib/data";
-import Link from "next/link";
+import { cn } from "@/lib/utils";
 
 export default function Projects() {
   return (
-    <section id="work" className="border-b border-line bg-surface py-24">
+    <section id="work" className="border-t border-ink/10 py-24 sm:py-32">
       <div className="container">
-        <motion.div
-          initial={{ opacity: 0, y: 16 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.3 }}
-          transition={{ duration: 0.6 }}
-          className="mb-14 max-w-xl"
-        >
-          <span className="text-[13px] font-bold uppercase tracking-widest text-primary">Selected Work</span>
-          <h2 className="mt-3 text-[32px] font-extrabold leading-tight tracking-tight text-ink sm:text-[38px]">
-            Products I&apos;ve worked on.
-          </h2>
-        </motion.div>
+        <SectionHeading
+          index="02"
+          yoruba="Iṣẹ́"
+          english="Work"
+          title={
+            <>
+              Selected work,{" "}
+              <span className="font-serif font-normal italic tracking-[-0.02em] text-primary">built for real people.</span>
+            </>
+          }
+          intro="Payments, deliveries, meal plans, lessons. Products Nigerians use every day — designed, built and shipped end to end."
+        />
 
-        <div className="grid gap-6 md:grid-cols-2">
-          {projects.map((p, i) => (
-            <motion.div
-              key={p.slug}
-              initial={{ opacity: 0, y: 16 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.3 }}
-              transition={{ duration: 0.5, delay: i * 0.06 }}
-            >
-              <Card className="flex h-full flex-col p-7 transition-shadow hover:shadow-[0_12px_32px_-16px_rgba(208,2,27,0.25)]">
-                <span className="mb-3 text-[12px] font-bold uppercase tracking-wide text-primary">{p.tagline}</span>
-                <h3 className="mb-3 text-[21px] font-bold text-ink">{p.name}</h3>
-                <p className="mb-6 flex-grow text-[14.5px] leading-relaxed text-ink-soft">{p.description}</p>
-                <div className="mb-6 flex flex-wrap gap-2">
-                  {p.stack.map((s) => (
-                    <Badge key={s}>{s}</Badge>
-                  ))}
-                </div>
-                {p.link && (
-                  <Link
-                    href={p.link}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex w-fit items-center gap-1 border-b border-ink/15 pb-0.5 text-[13px] font-bold text-ink transition-colors hover:border-primary hover:text-primary"
+        <div className="mt-20 space-y-24 sm:space-y-32">
+          {projects.map((p, i) => {
+            const flip = i % 2 === 1;
+            return (
+              <article key={p.slug} className="grid items-center gap-8 lg:grid-cols-12 lg:gap-14">
+                {/* Visual panel */}
+                <Reveal className={cn("lg:col-span-7", flip && "lg:order-2")}>
+                  <div
+                    className="group relative aspect-[5/4] overflow-hidden rounded-xl sm:aspect-[16/11]"
+                    style={{ backgroundColor: p.theme.bg, color: p.theme.fg }}
                   >
-                    Live site <ArrowUpRight className="h-3.5 w-3.5" />
-                  </Link>
-                )}
-              </Card>
-            </motion.div>
-          ))}
+                    <Adire
+                      variant={p.theme.pattern}
+                      color={p.theme.fg}
+                      size={64}
+                      strokeWidth={1.2}
+                      className="opacity-[0.16] transition-transform duration-[1.2s] ease-out group-hover:scale-110"
+                    />
+                    <div className="relative flex h-full flex-col justify-between p-6 sm:p-9">
+                      <div className="flex items-start justify-between font-mono text-[11.5px] uppercase tracking-[0.14em] opacity-80">
+                        <span>
+                          {String(i + 1).padStart(2, "0")} / {String(projects.length).padStart(2, "0")}
+                        </span>
+                        <span>{p.tagline}</span>
+                      </div>
+                      <p className="font-serif text-[64px] italic leading-[0.9] tracking-[-0.02em] sm:text-[104px]">
+                        {p.name}
+                      </p>
+                      <div className="flex flex-wrap gap-2">
+                        {p.platforms.map((pl) => (
+                          <span
+                            key={pl}
+                            className="rounded-full border px-3 py-1 text-[12.5px] font-medium backdrop-blur-sm"
+                            style={{ borderColor: `${p.theme.fg}40`, backgroundColor: `${p.theme.fg}12` }}
+                          >
+                            {pl}
+                          </span>
+                        ))}
+                      </div>
+                    </div>
+                  </div>
+                </Reveal>
+
+                {/* Copy */}
+                <Reveal delay={0.08} className={cn("lg:col-span-5", flip && "lg:order-1")}>
+                  <p className="eyebrow text-primary">{p.tagline}</p>
+                  <h3 className="display mt-3 text-[34px] leading-none sm:text-[42px]">{p.name}</h3>
+                  <p className="mt-5 text-[17px] leading-relaxed text-ink">{p.description}</p>
+                  <ul className="mt-6 space-y-3 border-t border-ink/10 pt-6">
+                    {p.highlights.map((h) => (
+                      <li key={h} className="flex gap-3 text-[15px] leading-relaxed text-ink-soft">
+                        <span className="mt-[9px] h-1.5 w-1.5 shrink-0 rotate-45 bg-ochre" />
+                        {h}
+                      </li>
+                    ))}
+                  </ul>
+                  <p className="mt-6 font-mono text-[12px] leading-relaxed text-ink-faint">{p.stack.join("  /  ")}</p>
+                  {p.link && (
+                    <a
+                      href={p.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="group mt-7 inline-flex items-center gap-2 rounded-full border border-ink/15 px-5 py-2.5 text-[14px] font-semibold transition-colors hover:border-ink hover:bg-ink hover:text-paper"
+                    >
+                      Visit live site
+                      <ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+                    </a>
+                  )}
+                </Reveal>
+              </article>
+            );
+          })}
         </div>
       </div>
     </section>

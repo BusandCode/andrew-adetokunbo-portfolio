@@ -1,8 +1,16 @@
 # Andrew Adetokunbo — Portfolio (Next.js)
 
-Built with Next.js 14 (App Router), React, TypeScript, Tailwind CSS, hand-rolled
-shadcn-style UI primitives, Lucide icons, Framer Motion, React Hook Form + Zod,
-Sanity CMS, and Resend. Red primary (`#D0021B`) on a white background.
+Built with Next.js 14 (App Router), React, TypeScript, Tailwind CSS, Lucide icons,
+Framer Motion, React Hook Form + Zod, and Resend.
+
+## Design
+
+Warm sand paper (`#F5F0E6`), ink (`#15120E`), Naija green (`#0E7A45`), adire
+indigo (`#1C2752`), ochre (`#D99A1E`) and clay (`#B5532E`). Type is Bricolage
+Grotesque, Instrument Serif (italics) and JetBrains Mono, loaded with `next/font`.
+The repeating motifs in `components/Adire.tsx` are SVG patterns inspired by adire,
+the Yoruba indigo resist-dyed cloth. Section labels pair a Yoruba word with its
+English gloss; Pidgin is used for a few headlines and messages.
 
 ## Getting started
 
@@ -31,8 +39,16 @@ in `sanity/lib/client.ts`. To move project content into Sanity:
 
 ## Resend (contact form)
 
-Set `RESEND_API_KEY` in `.env.local` to enable `/api/contact`. Without it, the
-route returns a clear error instead of silently failing.
+The contact form posts to `/api/contact`, which sends email with Resend.
+
+1. Sign up at resend.com **with adetokunboandrew2@gmail.com** (the default sender
+   `onboarding@resend.dev` only delivers to the Resend account's own email).
+2. Create an API key and set `RESEND_API_KEY` in `.env.local` for local dev **and**
+   in Vercel → Project → Settings → Environment Variables, then redeploy.
+3. Optional: verify your own domain in Resend and set `CONTACT_FROM_EMAIL`
+   (and `CONTACT_TO_EMAIL` to send somewhere else).
+
+Without a key the route returns 503 and the form tells visitors to email directly.
 
 ## Notes
 

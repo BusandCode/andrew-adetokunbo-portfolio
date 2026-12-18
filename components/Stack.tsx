@@ -1,48 +1,43 @@
-"use client";
-
-import { motion } from "framer-motion";
+import { Reveal } from "@/components/Reveal";
+import { SectionHeading } from "@/components/SectionHeading";
 import { skills } from "@/lib/data";
 
 export default function Stack() {
   return (
-    <section id="stack" className="border-b border-line py-24">
+    <section id="stack" className="py-24 sm:py-32">
       <div className="container">
-        <motion.div
-          initial={{ opacity: 0, y: 16 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.3 }}
-          transition={{ duration: 0.6 }}
-          className="mb-14 max-w-xl"
-        >
-          <span className="text-[13px] font-bold uppercase tracking-widest text-primary">Stack</span>
-          <h2 className="mt-3 text-[32px] font-extrabold leading-tight tracking-tight text-ink sm:text-[38px]">
-            What I build with.
-          </h2>
-        </motion.div>
+        <SectionHeading
+          index="04"
+          yoruba="Irinṣẹ́"
+          english="Tools"
+          title={
+            <>
+              The toolbox,{" "}
+              <span className="font-serif font-normal italic tracking-[-0.02em] text-primary">well used.</span>
+            </>
+          }
+        />
 
-        <div className="grid gap-x-10 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-16 border-t border-ink/15">
           {skills.map((group, i) => (
-            <motion.div
-              key={group.label}
-              initial={{ opacity: 0, y: 16 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.3 }}
-              transition={{ duration: 0.5, delay: i * 0.05 }}
-            >
-              <h4 className="mb-4 border-b border-line pb-3 text-[12.5px] font-extrabold uppercase tracking-wide text-ink-faint">
-                {group.label}
-              </h4>
-              <div className="flex flex-wrap gap-2">
-                {group.items.map((item) => (
-                  <span
-                    key={item}
-                    className="rounded-sm border border-line px-3 py-1.5 text-[13px] font-semibold text-ink transition-colors hover:border-primary hover:text-primary"
-                  >
-                    {item}
-                  </span>
-                ))}
+            <Reveal key={group.label} delay={i * 0.04}>
+              <div className="grid gap-4 border-b border-ink/15 py-8 md:grid-cols-12 md:gap-10">
+                <div className="flex items-baseline gap-3 md:col-span-4">
+                  <span className="font-mono text-[11.5px] text-primary">{String(i + 1).padStart(2, "0")}</span>
+                  <h3 className="text-[22px] font-semibold tracking-tight">{group.label}</h3>
+                </div>
+                <ul className="flex flex-wrap gap-2 md:col-span-8">
+                  {group.items.map((item) => (
+                    <li
+                      key={item}
+                      className="rounded-full border border-ink/15 bg-paper px-4 py-2 text-[14px] font-medium text-ink transition-colors hover:border-primary hover:bg-primary hover:text-paper"
+                    >
+                      {item}
+                    </li>
+                  ))}
+                </ul>
               </div>
-            </motion.div>
+            </Reveal>
           ))}
         </div>
       </div>
