@@ -30,18 +30,19 @@ export default function About() {
         >
           <span className="text-[13px] font-bold uppercase tracking-widest text-primary">Who am I?</span>
           <h2 className="mt-3 text-[32px] font-extrabold leading-tight tracking-tight text-ink sm:text-[38px]">
-            Andrew Adetokunbo — Software Engineer, and the person behind BusandCode.
+            Andrew Adetokunbo — Frontend &amp; Mobile Engineer, and the person behind BusandCode.
           </h2>
           <p className="mt-6 text-[15.5px] leading-relaxed text-ink-soft">
-            I focus on building modern digital products that solve real problems. I specialize in
-            full-stack and mobile app development — React, Next.js, TypeScript, React Native,
-            Node.js, PostgreSQL, Supabase, and Tailwind CSS — turning ideas, designs, and business
-            requirements into clean, responsive, scalable, and reliable products.
+            I&apos;m a software engineer focused on frontend and mobile development. I build web and
+            mobile products with React, Next.js, React Native (Expo) and TypeScript, and develop the
+            Node.js/NestJS APIs and PostgreSQL databases behind them. I&apos;m currently a Software
+            Engineer at Salesplat, building an AI-powered career-guidance and skill-assessment
+            platform.
           </p>
           <p className="mt-4 text-[15.5px] leading-relaxed text-ink-soft">
-            Through BusandCode, I build digital solutions for businesses, startups, and individuals —
-            web and mobile applications, e-commerce platforms, fintech solutions, healthcare
-            products, and business-focused systems.
+            I turn Figma designs into clean, responsive interfaces, manage state and data fetching
+            with TanStack Query and Zustand, integrate payments and KYC, ship mobile releases with
+            EAS Build and OTA updates, and debug issues across the stack.
           </p>
         </motion.div>
 

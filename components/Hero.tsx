@@ -21,7 +21,7 @@ export default function Hero() {
             className="mb-6 inline-flex items-center gap-2 rounded-sm border border-primary/20 bg-primary/5 px-3 py-1.5 text-[12.5px] font-semibold text-primary"
           >
             <span className="h-1.5 w-1.5 rounded-full bg-primary" />
-            Available for select engagements
+            Software Engineer at Salesplat
           </motion.div>
 
           <motion.h1
@@ -30,7 +30,7 @@ export default function Hero() {
             transition={{ duration: 0.6, delay: 0.1 }}
             className="max-w-xl text-[42px] font-extrabold leading-[1.05] tracking-tight text-ink sm:text-[58px]"
           >
-            Full-stack developer, <span className="text-primary">building products</span> end to end.
+            Frontend &amp; mobile engineer, <span className="text-primary">building products</span> end to end.
           </motion.h1>
 
           <motion.p
@@ -39,8 +39,8 @@ export default function Hero() {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="mt-6 max-w-lg text-[17px] leading-relaxed text-ink-soft"
           >
-            I design and ship production web and mobile products — from Figma to database schema —
-            for fintech, healthcare, and e-commerce platforms based out of Ondo, Nigeria.
+            I build web and mobile products with React, Next.js, React Native (Expo) and TypeScript —
+            and the Node.js/NestJS APIs and PostgreSQL databases behind them. Based in Ondo, Nigeria.
           </motion.p>
 
           <motion.div
@@ -83,7 +83,7 @@ export default function Hero() {
             />
             <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/55 to-transparent px-5 py-4">
               <p className="text-[13px] font-semibold text-white">Andrew Adetokunbo</p>
-              <p className="text-[11.5px] text-white/70">Full-Stack Developer</p>
+              <p className="text-[11.5px] text-white/70">Frontend &amp; Mobile Engineer</p>
             </div>
           </div>
         </motion.div>

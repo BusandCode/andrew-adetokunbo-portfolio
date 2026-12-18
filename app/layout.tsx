@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Andrew Adetokunbo — Full-Stack Developer",
+  title: "Andrew Adetokunbo — Frontend & Mobile Engineer",
   description:
-    "Full-stack developer building production web and mobile products for fintech, healthcare, and e-commerce.",
+    "Frontend & mobile engineer building web and mobile products with React, Next.js, React Native (Expo) and TypeScript.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
