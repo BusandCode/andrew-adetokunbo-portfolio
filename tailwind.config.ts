@@ -27,13 +27,6 @@ const config: Config = {
         mono: ["var(--font-mono)", "ui-monospace", "monospace"],
       },
       borderRadius: { sm: "6px", md: "12px", lg: "20px", xl: "28px" },
-      keyframes: {
-        marquee: { from: { transform: "translateX(0)" }, to: { transform: "translateX(-50%)" } },
-      },
-      animation: {
-        marquee: "marquee 40s linear infinite",
-        "spin-slow": "spin 22s linear infinite",
-      },
     },
   },
   plugins: [],

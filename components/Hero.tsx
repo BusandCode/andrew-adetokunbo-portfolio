@@ -99,21 +99,6 @@ export default function Hero() {
                 </div>
               </div>
             </div>
-
-            {/* Rotating badge */}
-            <div className="absolute -left-8 -top-8 hidden h-32 w-32 sm:block lg:-left-14">
-              <div className="relative h-full w-full rounded-full bg-ochre text-ink shadow-[0_14px_30px_-14px_rgba(21,18,14,0.5)]">
-                <svg viewBox="0 0 100 100" className="h-full w-full animate-spin-slow">
-                  <defs>
-                    <path id="badge-circle" d="M50,50 m-37,0 a37,37 0 1,1 74,0 a37,37 0 1,1 -74,0" />
-                  </defs>
-                  <text className="fill-ink font-mono text-[9.6px] font-medium uppercase tracking-[0.2em]">
-                    <textPath href="#badge-circle">Made in Ondo • Built for anywhere •</textPath>
-                  </text>
-                </svg>
-                <span className="absolute inset-0 grid place-items-center font-serif text-[30px] italic">A.</span>
-              </div>
-            </div>
           </motion.div>
         </div>
 
