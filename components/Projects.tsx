@@ -11,7 +11,6 @@ export default function Projects() {
       <div className="container">
         <SectionHeading
           index="02"
-          yoruba="Iṣẹ́"
           english="Work"
           title={
             <>
@@ -19,7 +18,7 @@ export default function Projects() {
               <span className="font-serif font-normal italic tracking-[-0.02em] text-primary">built for real people.</span>
             </>
           }
-          intro="Payments, deliveries, meal plans, lessons. Products Nigerians use every day — designed, built and shipped end to end."
+          intro="Payments, deliveries, meal plans and lessons: products that Nigerians use every day, designed, built and delivered from start to finish."
         />
 
         <div className="mt-20 space-y-24 sm:space-y-32">

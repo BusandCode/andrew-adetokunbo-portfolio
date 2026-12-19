@@ -8,7 +8,6 @@ export default function Stack() {
       <div className="container">
         <SectionHeading
           index="04"
-          yoruba="Irinṣẹ́"
           english="Tools"
           title={
             <>

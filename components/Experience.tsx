@@ -19,7 +19,6 @@ export default function Experience() {
         <SectionHeading
           dark
           index="03"
-          yoruba="Ìrírí"
           english="Experience"
           title={
             <>

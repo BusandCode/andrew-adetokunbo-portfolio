@@ -74,7 +74,7 @@ export default function Navbar() {
             href="#contact"
             className="group inline-flex h-10 items-center gap-1.5 rounded-full bg-ink px-5 text-[13.5px] font-semibold text-paper transition-colors hover:bg-primary"
           >
-            Let&apos;s talk
+            Contact me
             <ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
           </a>
         </div>
@@ -115,7 +115,7 @@ export default function Navbar() {
               onClick={() => setOpen(false)}
               className="mt-2 flex h-12 items-center justify-center gap-2 rounded-full bg-primary text-[15px] font-semibold text-paper"
             >
-              Oya, let&apos;s talk <ArrowUpRight className="h-4 w-4" />
+              Contact me <ArrowUpRight className="h-4 w-4" />
             </a>
             <p className="mt-3 text-center font-mono text-[11px] text-ink-faint">
               Ondo, Nigeria · <LocalTime />

@@ -49,9 +49,9 @@ export const projects: Project[] = [
     name: "Clune",
     tagline: "Fintech & vehicle commerce",
     description:
-      "Buy a tricycle or e-bike outright or on installments. I was the sole engineer — designed, built, released and maintained the buyer app, admin dashboard and backend API.",
+      "Buy a tricycle or e-bike outright or on instalments. I was the sole engineer — designed, built, released and maintained the buyer app, admin dashboard and backend API.",
     highlights: [
-      "Flex Pay installment financing and Buy Now outright purchase, on one canonical payment-status lifecycle.",
+      "Flex Pay instalment financing and Buy Now outright purchase, on one canonical payment-status lifecycle.",
       "Paystack and in-app wallet payments, Dojah KYC verification and real-time order tracking.",
       "Admin panel with role-based access control across 10+ admin roles.",
     ],
@@ -125,7 +125,7 @@ export const jobs: Job[] = [
     dates: "May 2026 – Nov 2026",
     points: [
       "Owned Clune end to end as the only engineer: architecture, React Native/Expo buyer app, React/TypeScript admin panel, Node.js/Express/TypeScript backend on PostgreSQL, deployment and production support.",
-      "Designed and built the Flex Pay installment-financing system: a single canonical payment-status lifecycle, database schema and admin approval workflows.",
+      "Designed and built the Flex Pay instalment-financing system: a single canonical payment-status lifecycle, database schema and admin approval workflows.",
       "Architected the admin panel from scratch (Vite, React, TypeScript, TanStack Query, Zustand, Tailwind, React Router) with role-based access control across 10+ admin roles.",
       "Integrated Paystack and in-app wallet payments, Dojah KYC verification and FCM push notifications.",
       "Ran mobile releases with EAS Build and over-the-air (OTA) updates; deployed the backend on Render.",

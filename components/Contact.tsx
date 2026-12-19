@@ -63,27 +63,22 @@ export default function Contact() {
               <p className="eyebrow flex items-center gap-3 text-paper/60">
                 <span className="text-ochre">05</span>
                 <span className="h-px w-8 bg-paper/25" />
-                <span>
-                  Ẹ jẹ́ ká sọ̀rọ̀ <span className="opacity-60">· Let&apos;s talk</span>
-                </span>
+                <span>Contact</span>
               </p>
             </Reveal>
             <Reveal delay={0.05}>
               <h2 className="display mt-7 text-[44px] leading-[0.98] sm:text-[68px]">
-                You get project?{" "}
+                Have a project in mind?{" "}
                 <span className="font-serif font-normal italic tracking-[-0.02em] text-ochre">
-                  Oya, make we build am.
+                  Let us build it together.
                 </span>
               </h2>
-              <p className="mt-3 font-mono text-[11.5px] uppercase tracking-[0.14em] text-paper/40">
-                Got a project? Come, let&apos;s build it.
-              </p>
             </Reveal>
             <Reveal delay={0.1}>
               <p className="mt-8 max-w-md text-[17px] leading-relaxed text-paper/70">
-                Founder, startup or team — if you want to build a new product, improve an existing one
-                or turn an idea into something people can use, send a message. I reply within 24 hours.
-                No wahala.
+                Whether you are a founder, a startup or an established organisation, if you would like to
+                build a new product, improve an existing one or turn an idea into a working solution,
+                kindly send me a message. I will revert within 24 hours.
               </p>
             </Reveal>
 
@@ -114,7 +109,7 @@ export default function Contact() {
                   </li>
                 ))}
                 <li className="flex items-center gap-3 py-4 text-[15px] text-paper/60">
-                  <MapPin className="h-4 w-4 text-paper/50" /> Ondo, Nigeria — working with teams anywhere
+                  <MapPin className="h-4 w-4 text-paper/50" /> Ondo State, Nigeria. Available to work with teams anywhere.
                 </li>
               </ul>
             </Reveal>
@@ -136,11 +131,11 @@ export default function Contact() {
                       <Check className="h-6 w-6" />
                     </span>
                     <h3 className="display mt-6 text-[36px] leading-none">
-                      E don land<span className="text-primary">!</span>
+                      Message received<span className="text-primary">.</span>
                     </h3>
                     <p className="mt-4 max-w-sm text-[16px] leading-relaxed text-ink-soft">
-                      Thank you{sentTo ? `, ${sentTo}` : ""} — your message is in my inbox. I&apos;ll get
-                      back to you within 24 hours.
+                      Thank you{sentTo ? `, ${sentTo}` : ""}. Your message has been delivered and I will
+                      revert within 24 hours.
                     </p>
                     <button
                       type="button"
@@ -243,12 +238,12 @@ export default function Contact() {
                           </>
                         )}
                       </button>
-                      <p className="text-[12.5px] text-ink-faint">Replies within 24 hours.</p>
+                      <p className="text-[12.5px] text-ink-faint">I typically revert within 24 hours.</p>
                     </div>
 
                     {status === "error" && (
                       <p role="alert" className="rounded-md border border-clay/30 bg-clay/10 px-4 py-3 text-[14px] text-clay">
-                        {errorMsg} Please email me directly at{" "}
+                        {errorMsg} Kindly email me directly at{" "}
                         <a href={`mailto:${EMAIL}`} className="font-semibold underline underline-offset-2">
                           {EMAIL}
                         </a>
@@ -272,7 +267,7 @@ export default function Contact() {
           </p>
           <div className="mt-10 flex flex-col gap-4 font-mono text-[11.5px] uppercase tracking-[0.12em] text-paper/50 sm:flex-row sm:items-center sm:justify-between">
             <span>© {new Date().getFullYear()} BusandCode · Andrew Adetokunbo</span>
-            <span>Made with care in Ondo, Nigeria 🇳🇬</span>
+            <span>Made with care in Ondo State, Nigeria 🇳🇬</span>
             <a href="#home" className="transition-colors hover:text-ochre">
               Back to top ↑
             </a>

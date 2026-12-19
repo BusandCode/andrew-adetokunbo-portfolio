@@ -21,9 +21,9 @@ export default function Hero() {
           <div className="lg:col-span-7">
             <motion.p {...up(0)} className="eyebrow flex flex-wrap items-center gap-3 text-ink-faint">
               <span className="rounded-full border border-primary/25 bg-primary-light px-3 py-1 text-primary">
-                Ẹ kú àbọ̀ — welcome
+                Software Engineer at Salesplat
               </span>
-              <span>Software Engineer @ Salesplat</span>
+              <span>Ondo State, Nigeria</span>
             </motion.p>
 
             <motion.h1
@@ -36,9 +36,9 @@ export default function Hero() {
             </motion.h1>
 
             <motion.p {...up(0.16)} className="mt-7 max-w-[34rem] text-[17.5px] leading-relaxed text-ink-soft">
-              Frontend &amp; mobile engineer from Ondo, Nigeria. I turn Figma into fast, responsive
-              interfaces with React, Next.js and React Native — and build the Node.js/NestJS APIs and
-              PostgreSQL databases behind them.
+              I am a frontend and mobile engineer based in Ondo State, Nigeria. I convert Figma designs
+              into fast, responsive interfaces with React, Next.js and React Native, and I also build
+              the Node.js/NestJS APIs and PostgreSQL databases that power them.
             </motion.p>
 
             <motion.div {...up(0.24)} className="mt-10 flex flex-wrap items-center gap-3">
@@ -53,7 +53,7 @@ export default function Hero() {
                 href="#contact"
                 className="group inline-flex h-[52px] items-center gap-2 rounded-full border border-ink/15 px-7 text-[15px] font-semibold text-ink transition-colors hover:border-ink hover:bg-ink hover:text-paper"
               >
-                Oya, let&apos;s talk
+                Contact me
                 <ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
               </a>
               <a
@@ -111,7 +111,7 @@ export default function Hero() {
             ["Now", "Salesplat — AI career guidance"],
             ["Focus", "React · React Native · TypeScript"],
             ["Shipped", "5 products · 4 mobile apps"],
-            ["Based in", "Ondo, Nigeria (WAT)"],
+            ["Based in", "Ondo State, Nigeria (WAT)"],
           ].map(([k, v], i) => (
             <div
               key={k}

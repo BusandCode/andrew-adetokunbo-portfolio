@@ -4,19 +4,16 @@ import { SectionHeading } from "@/components/SectionHeading";
 
 const principles = [
   {
-    title: "Make e work, make e fine.",
-    gloss: "Make it work, make it beautiful.",
-    body: "Software should be intuitive, fast and genuinely useful — not just pretty in a Figma file.",
+    title: "Build it well, build it right.",
+    body: "Good software should be intuitive, fast and genuinely useful to the people who rely on it, not merely attractive in a Figma file.",
   },
   {
-    title: "AI na tool, I own the system.",
-    gloss: "AI is a tool; I own the system.",
-    body: "I use Claude and ChatGPT to research, prototype and debug faster — and I still understand every line that ships.",
+    title: "AI assists. I take ownership.",
+    body: "I use Claude and ChatGPT to research, prototype and debug faster, but I remain fully responsible for, and understand, every line that goes into production.",
   },
   {
-    title: "Small small, every day.",
-    gloss: "Little by little, every day.",
-    body: "Always learning, always shipping — alongside founders, designers and other developers.",
+    title: "Steady growth, every day.",
+    body: "I keep learning and keep delivering, working hand in hand with founders, designers and fellow developers.",
   },
 ];
 
@@ -33,7 +30,6 @@ export default function About() {
       <div className="container">
         <SectionHeading
           index="01"
-          yoruba="Nípa mi"
           english="About"
           title={
             <>
@@ -47,20 +43,21 @@ export default function About() {
           <div className="hidden md:col-span-4 md:block" />
           <Reveal className="space-y-5 text-[17px] leading-relaxed text-ink-soft md:col-span-8 lg:col-span-7">
             <p>
-              I&apos;m a software engineer focused on frontend and mobile development. I build web and
+              I am a software engineer with a focus on frontend and mobile development. I build web and
               mobile products with <span className="text-ink">React, Next.js, React Native (Expo) and
               TypeScript</span>, and develop the Node.js/NestJS APIs and PostgreSQL databases behind
               them.
             </p>
             <p>
-              Right now I&apos;m a Software Engineer at <span className="text-ink">Salesplat</span>,
-              building an AI-powered career-guidance and skill-assessment platform. Before that I was
-              the only engineer on Clune — from the first database table to the app-store release.
+              At present, I work as a Software Engineer at <span className="text-ink">Salesplat</span>,
+              where I am building an AI-powered career-guidance and skill-assessment platform.
+              Previously, I was the sole engineer on Clune, handling everything from the first database
+              table to the app-store release.
             </p>
             <p>
-              Day to day, I turn Figma designs into clean, responsive interfaces, manage state and data
-              with TanStack Query and Zustand, integrate payments and KYC, ship mobile releases with EAS
-              Build and OTA updates, and chase bugs across the stack until they&apos;re gone.
+              On a daily basis, I convert Figma designs into clean, responsive interfaces, manage state
+              and data with TanStack Query and Zustand, integrate payments and KYC, roll out mobile
+              releases with EAS Build and OTA updates, and resolve issues across the entire stack.
             </p>
           </Reveal>
         </div>
@@ -93,7 +90,6 @@ export default function About() {
                 <div className="relative">
                   <span className="font-mono text-[11.5px] text-ochre">0{i + 1}</span>
                   <h3 className="mt-6 font-serif text-[30px] italic leading-[1.05]">{p.title}</h3>
-                  <p className="mt-1 font-mono text-[11px] uppercase tracking-[0.12em] text-paper/45">{p.gloss}</p>
                   <p className="mt-6 text-[15px] leading-relaxed text-paper/75">{p.body}</p>
                 </div>
               </article>

@@ -2,11 +2,10 @@ import { Reveal } from "@/components/Reveal";
 import { cn } from "@/lib/utils";
 
 /**
- * Section label = number + Yoruba word + English gloss, e.g. "02 — Iṣẹ́ · Work".
+ * Section label = number + name, e.g. "02 — Work".
  */
 export function SectionHeading({
   index,
-  yoruba,
   english,
   title,
   intro,
@@ -14,7 +13,6 @@ export function SectionHeading({
   className,
 }: {
   index: string;
-  yoruba: string;
   english: string;
   title: React.ReactNode;
   intro?: React.ReactNode;
@@ -28,7 +26,7 @@ export function SectionHeading({
           <span className={dark ? "text-ochre" : "text-primary"}>{index}</span>
           <span className={cn("h-px w-8", dark ? "bg-paper/25" : "bg-ink/20")} />
           <span>
-            {yoruba} <span className="opacity-60">· {english}</span>
+            {english}
           </span>
         </p>
       </Reveal>
