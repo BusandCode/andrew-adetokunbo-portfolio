@@ -223,9 +223,9 @@ export const projects: Project[] = [
     name: "Edamaa",
     tagline: "Ask at the second you get stuck",
     description:
-      "A learning platform where a question is pinned to the exact moment in the video that caused it.",
+      "A learning platform for students, tutors and schools, being built around questions pinned to the exact moment in a video.",
     highlights: [
-      "A tutor or classmate answers with the context already there.",
+      "Pinned questions are in development, so a tutor can answer with the context already there.",
       "Students, tutors and schools each have their own way in.",
     ],
     platforms: ["Web app"],
@@ -238,15 +238,15 @@ export const projects: Project[] = [
     theme: { bg: "#3A0CA3", fg: "#F5F0E6", pattern: "eleko" },
     study: {
       role: "Interface and animations, with Hurkify Technology",
-      status: "Live",
+      status: "Website live, platform in development",
       problem:
         "Watching a lesson alone, you lose the thread at one particular second. By the time you find someone to ask, you have to explain the lesson before you can explain the question.",
       parts: [
         {
           title: "The timeline carries the question",
-          body: "The lesson’s time bar is the main idea, so it appears on the home page and on the course cards too, showing where questions gather.",
+          body: "The lesson’s time bar is the main idea, so the home page opens with it. Pinning a real question to it is the feature being built next.",
           shots: [
-            { src: "/projects/edamaa-courses.webp", alt: "Edamaa courses with question markers on each card" },
+            { src: "/projects/edamaa-courses.webp", alt: "Edamaa subjects, from backend development to astronomy" },
           ],
         },
         {
@@ -258,7 +258,7 @@ export const projects: Project[] = [
         },
       ],
       results: [
-        "Live in the browser, with layouts for phones and desktops.",
+        "The website is live, with layouts for phones and desktops.",
         "Reusable screens and motion built from the design files.",
       ],
     },
