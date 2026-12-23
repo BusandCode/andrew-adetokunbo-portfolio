@@ -12,7 +12,10 @@ const serif = Instrument_Serif({
 });
 const mono = JetBrains_Mono({ subsets: ["latin", "latin-ext", "vietnamese"], variable: "--font-mono", display: "swap" });
 
+const host = process.env.VERCEL_PROJECT_PRODUCTION_URL;
+
 export const metadata: Metadata = {
+  metadataBase: new URL(host ? `https://${host}` : "http://localhost:3000"),
   title: "Andrew Adetokunbo — Software Engineer • Full stack",
   description:
     "I design, build and release apps, websites and the APIs behind them. See Hemera, Clune, Movana and more.",

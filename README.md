@@ -22,8 +22,10 @@ npm run dev
 
 ## Content
 
-Project, experience, and skills content lives in `lib/data.ts` and renders by
-default — no external services required to run the site.
+Project, experience, and skills content lives in `lib/data.ts`; no external
+services are needed to run the site. Every project there gets a card on the home
+page and its own case study at `/work/<slug>`. Its screenshots are in
+`public/projects` (desktop 1800 × 1125, phone 780 × 1688).
 
 ## Sanity (optional)
 

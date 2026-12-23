@@ -7,13 +7,13 @@ import { LocalTime } from "@/components/LocalTime";
 import { cn } from "@/lib/utils";
 
 const links = [
-  { href: "#about", label: "About" },
-  { href: "#work", label: "Work" },
-  { href: "#experience", label: "Experience" },
-  { href: "#stack", label: "Stack" },
+  { href: "/#about", label: "About" },
+  { href: "/#work", label: "Work" },
+  { href: "/#experience", label: "Experience" },
+  { href: "/#stack", label: "Stack" },
 ];
 
-export default function Navbar() {
+export default function Navbar({ solid = false }: { solid?: boolean }) {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
 
@@ -35,12 +35,12 @@ export default function Navbar() {
       <nav
         className={cn(
           "mx-auto flex h-14 max-w-[1200px] items-center justify-between rounded-full border px-3 pl-5 transition-all duration-300",
-          scrolled || open
+          solid || scrolled || open
             ? "border-ink/10 bg-paper/85 shadow-[0_10px_30px_-18px_rgba(21,18,14,0.35)] backdrop-blur-md"
             : "border-transparent bg-transparent"
         )}
       >
-        <a href="#home" className="group flex items-center gap-2.5" aria-label="Andrew Adetokunbo — home">
+        <a href="/#home" className="group flex items-center gap-2.5" aria-label="Andrew Adetokunbo — home">
           <span className="relative grid h-8 w-8 place-items-center overflow-hidden rounded-full bg-adire text-[13px] font-bold text-paper">
             A
             <span className="absolute bottom-0 right-0 h-2.5 w-2.5 rounded-tl-full bg-primary" />
@@ -71,7 +71,7 @@ export default function Navbar() {
             <LocalTime />
           </span>
           <a
-            href="#contact"
+            href="/#contact"
             className="group inline-flex h-10 items-center gap-1.5 rounded-full bg-ink px-5 text-[13.5px] font-semibold text-paper transition-colors hover:bg-primary"
           >
             Contact me
@@ -111,7 +111,7 @@ export default function Navbar() {
               </a>
             ))}
             <a
-              href="#contact"
+              href="/#contact"
               onClick={() => setOpen(false)}
               className="mt-2 flex h-12 items-center justify-center gap-2 rounded-full bg-primary text-[15px] font-semibold text-paper"
             >

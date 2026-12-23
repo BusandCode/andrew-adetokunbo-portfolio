@@ -1,5 +1,9 @@
-import { ArrowUpRight } from "lucide-react";
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 import { Adire } from "@/components/Adire";
+import { BrowserFrame, PhoneFrame } from "@/components/Frames";
+import { Parallax, Tilt } from "@/components/Motion";
+import { ProjectLinks } from "@/components/ProjectLinks";
 import { Reveal } from "@/components/Reveal";
 import { SectionHeading } from "@/components/SectionHeading";
 import { projects } from "@/lib/data";
@@ -21,52 +25,46 @@ export default function Projects() {
           intro="Payments, deliveries, meal plans and lessons: everyday problems, solved with software."
         />
 
-        <div className="mt-20 space-y-24 sm:space-y-32">
+        <div className="mt-20 space-y-24 sm:space-y-36">
           {projects.map((p, i) => {
             const flip = i % 2 === 1;
             return (
-              <article key={p.slug} className="grid items-center gap-8 lg:grid-cols-12 lg:gap-14">
-                {/* Visual panel */}
-                <Reveal className={cn("lg:col-span-7", flip && "lg:order-2")}>
-                  <div
-                    className="group relative aspect-[5/4] overflow-hidden rounded-xl sm:aspect-[16/11]"
-                    style={{ backgroundColor: p.theme.bg, color: p.theme.fg }}
-                  >
-                    <Adire
-                      variant={p.theme.pattern}
-                      color={p.theme.fg}
-                      size={64}
-                      strokeWidth={1.2}
-                      className="opacity-[0.16] transition-transform duration-[1.2s] ease-out group-hover:scale-110"
-                    />
-                    <div className="relative flex h-full flex-col justify-between p-6 sm:p-9">
-                      <div className="flex items-start justify-between font-mono text-[11.5px] uppercase tracking-[0.14em] opacity-80">
-                        <span>
-                          {String(i + 1).padStart(2, "0")} / {String(projects.length).padStart(2, "0")}
-                        </span>
+              <article key={p.slug} className="group relative grid items-center gap-8 lg:grid-cols-12 lg:gap-14">
+                <Reveal y={60} className={cn("lg:col-span-7", flip && "lg:order-2")}>
+                  <Tilt max={4}>
+                    <div className="relative aspect-[5/4] overflow-hidden rounded-xl sm:aspect-[16/11]" style={{ backgroundColor: p.theme.bg }}>
+                      <Adire
+                        variant={p.theme.pattern}
+                        color={p.theme.fg}
+                        size={64}
+                        strokeWidth={1.2}
+                        className="opacity-[0.16] transition-transform duration-[1.2s] ease-out group-hover:scale-125"
+                      />
+                      <div className="absolute left-[-3%] top-[13%] w-[88%] transition-transform duration-700 ease-out group-hover:-translate-y-3">
+                        <Parallax amount={40}>
+                          <BrowserFrame shot={p.cover} sizes="(min-width: 1024px) 620px, 90vw" />
+                        </Parallax>
                       </div>
-                      <h3 className="font-serif text-[64px] italic leading-[0.9] tracking-[-0.02em] sm:text-[104px]">
-                        {p.name}
-                      </h3>
-                      <div className="flex flex-wrap gap-2">
-                        {p.platforms.map((pl) => (
-                          <span
-                            key={pl}
-                            className="rounded-full border px-3 py-1 text-[12.5px] font-medium backdrop-blur-sm"
-                            style={{ borderColor: `${p.theme.fg}40`, backgroundColor: `${p.theme.fg}12` }}
-                          >
-                            {pl}
-                          </span>
-                        ))}
+                      <div
+                        className="absolute bottom-[-9%] right-[5%] w-[23%] transition-transform duration-700 ease-out group-hover:-translate-y-[9%] group-hover:rotate-3"
+                      >
+                        <Parallax amount={90} rotate={10}>
+                          <PhoneFrame shot={p.phone} sizes="(min-width: 1024px) 170px, 24vw" />
+                        </Parallax>
                       </div>
                     </div>
-                  </div>
+                  </Tilt>
                 </Reveal>
 
-                {/* Copy */}
                 <Reveal delay={0.08} className={cn("lg:col-span-5", flip && "lg:order-1")}>
-                  <p className="display text-[30px] leading-[1.05] sm:text-[38px]">{p.tagline}</p>
-                  <p className="mt-5 text-[17px] leading-relaxed text-ink">{p.description}</p>
+                  <h3 className="font-serif text-[54px] italic leading-none tracking-[-0.02em] sm:text-[72px]">
+                    {/* The link covers the whole card; the buttons below sit above it. */}
+                    <Link href={`/work/${p.slug}`} className="after:absolute after:inset-0 after:z-10 after:rounded-xl focus-visible:outline-none focus-visible:after:outline focus-visible:after:outline-2 focus-visible:after:outline-offset-8 focus-visible:after:outline-primary">
+                      {p.name}
+                    </Link>
+                  </h3>
+                  <p className="mt-3 text-[21px] font-semibold leading-snug tracking-tight">{p.tagline}</p>
+                  <p className="mt-4 text-[17px] leading-relaxed text-ink-soft">{p.description}</p>
                   <ul className="mt-6 space-y-3 border-t border-ink/10 pt-6">
                     {p.highlights.map((h) => (
                       <li key={h} className="flex gap-3 text-[15px] leading-relaxed text-ink-soft">
@@ -75,19 +73,13 @@ export default function Projects() {
                       </li>
                     ))}
                   </ul>
-                  <p className="mt-6 font-mono text-[12px] leading-relaxed text-ink-faint">{p.stack.join("  /  ")}</p>
-                  {p.link && (
-                    <a
-                      href={p.link}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="group mt-7 inline-flex items-center gap-2 rounded-full border border-ink/15 px-5 py-2.5 text-[14px] font-semibold transition-colors hover:border-ink hover:bg-ink hover:text-paper"
-                    >
-                      {p.linkLabel ?? "Visit website"}
-                      <span className="sr-only">: {p.name}</span>
-                      <ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-                    </a>
-                  )}
+                  <div className="mt-7 flex flex-wrap items-center gap-3">
+                    <span aria-hidden className="inline-flex min-h-[44px] items-center gap-2 rounded-full bg-ink px-5 text-[14px] font-semibold text-paper transition-colors group-hover:bg-primary">
+                      Read the case study
+                      <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+                    </span>
+                    <ProjectLinks project={p} className="relative z-20" />
+                  </div>
                 </Reveal>
               </article>
             );

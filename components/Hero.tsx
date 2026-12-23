@@ -4,6 +4,7 @@ import Image from "next/image";
 import { motion, useReducedMotion } from "framer-motion";
 import { ArrowDownRight, ArrowUpRight, Download } from "lucide-react";
 import { Adire } from "@/components/Adire";
+import { Letters, Tilt } from "@/components/Motion";
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
@@ -12,7 +13,7 @@ export default function Hero() {
   const up = (delay: number) =>
     reduce
       ? {}
-      : { initial: { opacity: 0, y: 24 }, animate: { opacity: 1, y: 0 }, transition: { duration: 0.8, delay, ease } };
+      : { "data-reveal": true, initial: { opacity: 0, y: 24 }, animate: { opacity: 1, y: 0 }, transition: { duration: 0.8, delay, ease } };
 
   return (
     <section id="home" className="relative overflow-hidden pt-32 pb-16 sm:pt-40 lg:pb-24">
@@ -30,7 +31,7 @@ export default function Hero() {
               className="display mt-7 text-[46px] leading-[0.95] sm:text-[72px] lg:text-[88px]"
             >
               I build web &amp; mobile products that{" "}
-              <span className="font-serif font-normal italic tracking-[-0.02em] text-primary">just work</span>
+              <Letters text="just work" delay={0.5} className="font-serif font-normal italic tracking-[-0.02em] text-primary" />
               <span className="text-ochre">.</span>
             </motion.h1>
 
@@ -69,11 +70,12 @@ export default function Hero() {
           <motion.div
             {...(reduce
               ? {}
-              : { initial: { opacity: 0, scale: 0.96 }, animate: { opacity: 1, scale: 1 }, transition: { duration: 1, delay: 0.1, ease } })}
+              : { "data-reveal": true, initial: { opacity: 0, scale: 0.96 }, animate: { opacity: 1, scale: 1 }, transition: { duration: 1, delay: 0.1, ease } })}
             className="relative mx-auto w-full max-w-[420px] lg:col-span-5 lg:mr-0"
           >
+            <Tilt>
             <div className="relative aspect-[4/5] overflow-hidden rounded-xl bg-adire">
-              <Adire variant="rings" color="#3A4A8C" size={56} className="opacity-70" />
+              <Adire variant="rings" color="#3A4A8C" size={56} className="adire-drift opacity-70" />
               <div className="absolute inset-3 overflow-hidden rounded-[20px]">
                 <Image
                   src="/busandcode.jpeg"
@@ -89,6 +91,7 @@ export default function Hero() {
                 </div>
               </div>
             </div>
+            </Tilt>
           </motion.div>
         </div>
 

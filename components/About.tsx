@@ -1,4 +1,5 @@
 import { Adire } from "@/components/Adire";
+import { CountUp } from "@/components/Motion";
 import { Reveal } from "@/components/Reveal";
 import { SectionHeading } from "@/components/SectionHeading";
 
@@ -62,7 +63,7 @@ export default function About() {
           {stats.map((s, i) => (
             <Reveal key={s.label} delay={i * 0.06} className="bg-paper p-6 sm:p-8">
               <p className="display text-[48px] leading-none sm:text-[64px]">
-                {s.value}
+                <CountUp value={s.value} />
                 <span className="text-primary">.</span>
               </p>
               <p className="mt-3 max-w-[14rem] text-[14px] leading-snug text-ink-soft">{s.label}</p>

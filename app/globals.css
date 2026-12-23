@@ -25,6 +25,17 @@ body {
   }
 }
 
+/* Cloth pattern sliding by exactly one 56px repeat, so the loop has no seam */
+.adire-drift {
+  inset: -56px !important;
+  width: calc(100% + 112px) !important;
+  height: calc(100% + 112px) !important;
+  animation: adire-drift 9s linear infinite;
+}
+@keyframes adire-drift {
+  to { transform: translate(56px, 56px); }
+}
+
 /* Subtle paper grain over the whole page */
 .grain::before {
   content: "";
@@ -38,4 +49,7 @@ body {
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  .adire-drift { animation: none; }
+  /* The server sends these hidden, ready to animate in */
+  [data-reveal] { opacity: 1 !important; transform: none !important; }
 }
