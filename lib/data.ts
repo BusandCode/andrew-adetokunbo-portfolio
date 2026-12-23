@@ -7,6 +7,8 @@ export interface Project {
   platforms: string[];
   stack: string[];
   link?: string;
+  /** Button text for the link. Defaults to "Visit website". */
+  linkLabel?: string;
   /** Visual treatment for the case-study panel */
   theme: { bg: string; fg: string; pattern: "rings" | "eleko" | "zigzag" | "sun" | "lattice" };
 }
@@ -34,14 +36,15 @@ export const projects: Project[] = [
     name: "Hemera",
     tagline: "Everyday-services platform",
     description:
-      "Food, laundry, meal plans and shopping in one place — two React Native apps and a web admin, all running on a single Supabase backend.",
+      "Food, laundry, meal plans and shopping in one place: a customer app, a vendor app and a web admin sharing one backend.",
     highlights: [
-      "Customer app: food ordering, laundry pickup booking, weekly meal-plan subscriptions, product shopping and an in-app wallet funded through Flutterwave.",
-      "Vendor app for restaurants and laundries: real-time order intake, status updates and short-video meal promotion.",
-      "Web admin: orders, pricing, payments, withdrawals and user accounts, managed from one place.",
+      "Customers order meals, book laundry pickups, subscribe to weekly plans and top up an in-app wallet.",
+      "Restaurants and laundries receive orders in real time and promote dishes with short videos.",
+      "The team manages pricing, withdrawals and accounts from the browser.",
     ],
     platforms: ["Customer app", "Vendor app", "Web admin"],
     stack: ["React Native (Expo)", "TypeScript", "Supabase", "Flutterwave"],
+    link: "https://hemeraweb.vercel.app/",
     theme: { bg: "#B5532E", fg: "#F5F0E6", pattern: "sun" },
   },
   {
@@ -49,14 +52,15 @@ export const projects: Project[] = [
     name: "Clune",
     tagline: "Fintech & vehicle commerce",
     description:
-      "Buy a tricycle or e-bike outright or on instalments. I was the sole engineer — designed, built, released and maintained the buyer app, admin dashboard and backend API.",
+      "Buy a tricycle or e-bike, either in full or in instalments. I created and maintained every part of it.",
     highlights: [
-      "Flex Pay instalment financing and Buy Now outright purchase, on one canonical payment-status lifecycle.",
-      "Paystack and in-app wallet payments, Dojah KYC verification and real-time order tracking.",
-      "Admin panel with role-based access control across 10+ admin roles.",
+      "Flex Pay splits the price over several months; Buy Now settles it at once.",
+      "Paystack checkout, Dojah identity checks and live order tracking.",
+      "Staff see only what their role allows.",
     ],
     platforms: ["Buyer app", "Admin panel", "REST API"],
     stack: ["React Native (Expo)", "React", "TypeScript", "Node.js", "Express", "PostgreSQL", "Paystack"],
+    link: "https://clune-ten.vercel.app/",
     theme: { bg: "#1C2752", fg: "#F5F0E6", pattern: "rings" },
   },
   {
@@ -64,13 +68,15 @@ export const projects: Project[] = [
     name: "Movana",
     tagline: "Logistics & delivery platform",
     description:
-      "A rider app and real-time backend that keep deliveries moving — and keep everyone informed of where the package is.",
+      "Keeps riders moving and everyone informed of where the package is.",
     highlights: [
-      "React Native rider app: dashboard, delivery details, proof of delivery and location-based features.",
-      "NestJS/TypeScript backend on PostgreSQL and Prisma, with real-time delivery tracking over Socket.IO.",
+      "Riders get a dashboard, job details, maps and proof of delivery.",
+      "Socket.IO pushes each location change as it happens.",
     ],
     platforms: ["Rider app", "Real-time API"],
     stack: ["NestJS", "React Native (Expo)", "PostgreSQL", "Prisma", "Socket.IO"],
+    link: "https://github.com/BusandCode/movana-rider",
+    linkLabel: "View the code",
     theme: { bg: "#0E7A45", fg: "#F5F0E6", pattern: "zigzag" },
   },
   {
@@ -80,8 +86,8 @@ export const projects: Project[] = [
     description:
       "Video lessons where students can ask a question at the exact second they get stuck — and get answers from verified tutors.",
     highlights: [
-      "Responsive frontend for video lessons, timestamped in-video Q&A and topic discussions.",
-      "Live Q&A and livestreaming, with smooth Framer Motion transitions.",
+      "Questions are pinned to the moment in the video they refer to.",
+      "Livestreams and topic discussions for learning together.",
     ],
     platforms: ["Web app"],
     stack: ["TypeScript", "React", "Tailwind CSS", "Framer Motion"],
@@ -95,8 +101,8 @@ export const projects: Project[] = [
     description:
       "A CMS-driven company website the team can update without touching code, with a contact form that actually delivers.",
     highlights: [
-      "Content managed in Sanity CMS, with Framer Motion animations.",
-      "Validated contact form (React Hook Form + Zod) that sends email through Resend.",
+      "Pages and posts are edited in Sanity.",
+      "Enquiries are validated, then emailed through Resend.",
     ],
     platforms: ["Website", "CMS"],
     stack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Sanity CMS"],
@@ -113,23 +119,23 @@ export const jobs: Job[] = [
     company: "Salesplat",
     dates: "Sep 2026 – Present",
     points: [
-      "Build frontend and backend features for an AI-powered career-guidance and skill-assessment platform, turning Figma designs into responsive React/TypeScript interfaces.",
-      "Develop and integrate REST APIs for test delivery, scoring and reporting.",
-      "Build the platform's core user flows: career-path recommendations for individuals, skill audits for organisations and candidate testing for recruiters.",
+      "Deliver features across the interface and the server for an AI-powered career-guidance and skill-assessment platform.",
+      "Develop REST APIs for test delivery, scoring and reporting.",
+      "Shape the core journeys: recommendations for individuals, skill audits for organisations and candidate testing for recruiters.",
     ],
   },
   {
     type: "Contract",
-    title: "Mobile Application Developer (Sole Full-Stack Engineer)",
+    title: "Sole Full-Stack Engineer",
     company: "Aurelius Ltd (Silver Group)",
     dates: "May 2026 – Nov 2026",
     points: [
-      "Owned Clune end to end as the only engineer: architecture, React Native/Expo buyer app, React/TypeScript admin panel, Node.js/Express/TypeScript backend on PostgreSQL, deployment and production support.",
-      "Designed and built the Flex Pay instalment-financing system: a single canonical payment-status lifecycle, database schema and admin approval workflows.",
-      "Architected the admin panel from scratch (Vite, React, TypeScript, TanStack Query, Zustand, Tailwind, React Router) with role-based access control across 10+ admin roles.",
-      "Integrated Paystack and in-app wallet payments, Dojah KYC verification and FCM push notifications.",
-      "Ran mobile releases with EAS Build and over-the-air (OTA) updates; deployed the backend on Render.",
-      "Diagnosed and fixed production issues across the stack: Prisma schema drift, raw SQL constraint violations, payment-flow race conditions and UI state bugs.",
+      "Owned Clune from architecture to production support: buyer app, admin panel, API and database.",
+      "Designed the instalment-financing system, with a single payment-status lifecycle and approval workflows.",
+      "Set up role-based access control for more than ten kinds of staff.",
+      "Integrated Paystack, wallet payments, Dojah KYC and push notifications.",
+      "Ran releases with EAS Build and over-the-air updates; hosted the server on Render.",
+      "Fixed production issues such as schema drift, SQL constraint violations and payment race conditions.",
     ],
   },
   {
@@ -138,8 +144,8 @@ export const jobs: Job[] = [
     company: "Crediometer",
     dates: "Apr 2026 – Oct 2026",
     points: [
-      "Built Android features in Kotlin, including NFC payment and voice payment flows, with a focus on performance and usability.",
-      "Built responsive web interfaces and helped write Software Requirement Specifications (SRS) covering workflows, features and technical requirements.",
+      "Built NFC and voice payment flows for Android in Kotlin.",
+      "Created web interfaces and helped write Software Requirement Specifications (SRS).",
     ],
   },
   {
@@ -148,17 +154,17 @@ export const jobs: Job[] = [
     company: "Hurkify Technology Limited",
     dates: "Dec 2025 – Sep 2026",
     points: [
-      "Built responsive web and mobile interfaces from Figma and maintained a reusable UI component system.",
-      "Integrated REST APIs and payment flows for dynamic data and transactions.",
-      "Built the Edamaa learning-platform frontend, including UI, animations and responsive layouts.",
-      "Built the company website (hurkifytechologylimited.com).",
+      "Turned designs into responsive screens and maintained a reusable component library.",
+      "Connected third-party services and payment flows.",
+      "Built the Edamaa learning platform's interface and animations.",
+      "Launched the company website.",
     ],
   },
 ];
 
 export const skills: SkillGroup[] = [
   {
-    label: "Frontend",
+    label: "Web",
     items: [
       "React", "Next.js", "TypeScript", "JavaScript", "HTML", "CSS", "Tailwind CSS",
       "TanStack Query", "Zustand", "React Router", "React Hook Form", "Zod", "Framer Motion",
@@ -166,7 +172,7 @@ export const skills: SkillGroup[] = [
   },
   {
     label: "Mobile",
-    items: ["React Native (Expo)", "EAS Build", "OTA updates", "Push notifications (FCM)", "Kotlin (Android)"],
+    items: ["React Native (Expo)", "EAS Build", "OTA updates", "Kotlin (Android)"],
   },
   {
     label: "Backend",

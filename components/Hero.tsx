@@ -21,9 +21,8 @@ export default function Hero() {
           <div className="lg:col-span-7">
             <motion.p {...up(0)} className="eyebrow flex flex-wrap items-center gap-3 text-ink-faint">
               <span className="rounded-full border border-primary/25 bg-primary-light px-3 py-1 text-primary">
-                Software Engineer at Salesplat
+                Software Engineer • Full stack
               </span>
-              <span>Ondo State, Nigeria</span>
             </motion.p>
 
             <motion.h1
@@ -36,9 +35,8 @@ export default function Hero() {
             </motion.h1>
 
             <motion.p {...up(0.16)} className="mt-7 max-w-[34rem] text-[17.5px] leading-relaxed text-ink-soft">
-              I am a frontend and mobile engineer based in Ondo State, Nigeria. I convert Figma designs
-              into fast, responsive interfaces with React, Next.js and React Native, and I also build
-              the Node.js/NestJS APIs and PostgreSQL databases that power them.
+              From the first sketch to the final release, I handle the whole job: the screens people
+              tap, the APIs behind them and the databases underneath.
             </motion.p>
 
             <motion.div {...up(0.24)} className="mt-10 flex flex-wrap items-center gap-3">
@@ -87,15 +85,7 @@ export default function Hero() {
                 />
                 <div className="absolute inset-0 bg-gradient-to-b from-adire-deep/75 via-transparent to-transparent" />
                 <div className="absolute inset-x-0 top-0 flex items-start justify-between p-5 text-paper">
-                  <div>
-                    <p className="text-[15px] font-semibold">Andrew Adetokunbo</p>
-                    <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-paper/70">
-                      Frontend &amp; Mobile
-                    </p>
-                  </div>
-                  <span className="rounded-full bg-paper/15 px-3 py-1 font-mono text-[10.5px] backdrop-blur">
-                    🇳🇬 Ondo, NG
-                  </span>
+                  <p className="text-[15px] font-semibold">Andrew Adetokunbo</p>
                 </div>
               </div>
             </div>
@@ -108,10 +98,10 @@ export default function Hero() {
           className="mt-16 grid grid-cols-2 border-t border-ink/15 sm:grid-cols-4 lg:mt-24"
         >
           {[
-            ["Now", "Salesplat — AI career guidance"],
-            ["Focus", "React · React Native · TypeScript"],
-            ["Shipped", "5 products · 4 mobile apps"],
-            ["Based in", "Ondo State, Nigeria (WAT)"],
+            ["Interfaces", "React · Next.js · Tailwind CSS"],
+            ["Mobile", "React Native · Expo"],
+            ["Server", "Node.js · NestJS · Express"],
+            ["Data", "PostgreSQL · Prisma · Supabase"],
           ].map(([k, v], i) => (
             <div
               key={k}

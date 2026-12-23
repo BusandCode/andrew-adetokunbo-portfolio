@@ -68,7 +68,7 @@ export default function Navbar() {
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-primary/60" />
               <span className="relative inline-flex h-2 w-2 rounded-full bg-primary" />
             </span>
-            Ondo · <LocalTime />
+            <LocalTime />
           </span>
           <a
             href="#contact"
@@ -118,7 +118,7 @@ export default function Navbar() {
               Contact me <ArrowUpRight className="h-4 w-4" />
             </a>
             <p className="mt-3 text-center font-mono text-[11px] text-ink-faint">
-              Ondo, Nigeria · <LocalTime />
+              My local time: <LocalTime />
             </p>
           </motion.div>
         )}

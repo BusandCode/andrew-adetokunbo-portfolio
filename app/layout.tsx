@@ -13,12 +13,12 @@ const serif = Instrument_Serif({
 const mono = JetBrains_Mono({ subsets: ["latin", "latin-ext", "vietnamese"], variable: "--font-mono", display: "swap" });
 
 export const metadata: Metadata = {
-  title: "Andrew Adetokunbo — Frontend & Mobile Engineer, Ondo, Nigeria",
+  title: "Andrew Adetokunbo — Software Engineer • Full stack",
   description:
-    "Frontend & mobile engineer in Ondo, Nigeria, building web and mobile products with React, Next.js, React Native (Expo) and TypeScript.",
+    "I design, build and release apps, websites and the APIs behind them. See Hemera, Clune, Movana and more.",
   openGraph: {
-    title: "Andrew Adetokunbo — Frontend & Mobile Engineer",
-    description: "Web and mobile products built in Ondo, Nigeria. React, React Native, TypeScript.",
+    title: "Andrew Adetokunbo — Software Engineer • Full stack",
+    description: "Apps, websites and the APIs behind them, taken from idea to release.",
     images: ["/busandcode.jpeg"],
   },
 };

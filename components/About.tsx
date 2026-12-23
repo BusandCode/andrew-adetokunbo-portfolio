@@ -20,7 +20,7 @@ const principles = [
 const stats = [
   { value: "4", label: "Mobile apps built and shipped" },
   { value: "10+", label: "Admin roles behind one RBAC system" },
-  { value: "1", label: "Engineer on Clune's entire stack" },
+  { value: "5", label: "Products featured below" },
   { value: "3", label: "Payment & KYC providers integrated" },
 ];
 
@@ -43,21 +43,16 @@ export default function About() {
           <div className="hidden md:col-span-4 md:block" />
           <Reveal className="space-y-5 text-[17px] leading-relaxed text-ink-soft md:col-span-8 lg:col-span-7">
             <p>
-              I am a software engineer with a focus on frontend and mobile development. I build web and
-              mobile products with <span className="text-ink">React, Next.js, React Native (Expo) and
-              TypeScript</span>, and develop the Node.js/NestJS APIs and PostgreSQL databases behind
-              them.
+              I like owning a product <span className="text-ink">end to end</span>. On Clune I was the only
+              engineer, handling everything from the first database table to the app-store release.
             </p>
             <p>
-              At present, I work as a Software Engineer at <span className="text-ink">Salesplat</span>,
-              where I am building an AI-powered career-guidance and skill-assessment platform.
-              Previously, I was the sole engineer on Clune, handling everything from the first database
-              table to the app-store release.
+              These days I am building an <span className="text-ink">AI-powered career-guidance platform</span>{" "}
+              that recommends paths to individuals and helps recruiters test candidates.
             </p>
             <p>
-              On a daily basis, I convert Figma designs into clean, responsive interfaces, manage state
-              and data with TanStack Query and Zustand, integrate payments and KYC, roll out mobile
-              releases with EAS Build and OTA updates, and resolve issues across the entire stack.
+              A normal week might include turning a Figma file into working screens, connecting a payment
+              provider, tracking down a stubborn production bug and sending an update to users&apos; phones.
             </p>
           </Reveal>
         </div>

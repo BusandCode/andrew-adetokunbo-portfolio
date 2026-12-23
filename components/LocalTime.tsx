@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-/** Live time in Ondo (West Africa Time, UTC+1). */
+/** Live West Africa Time (UTC+1). */
 export function LocalTime({ className }: { className?: string }) {
   const [time, setTime] = useState<string | null>(null);
 

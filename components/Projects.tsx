@@ -15,10 +15,10 @@ export default function Projects() {
           title={
             <>
               Selected work,{" "}
-              <span className="font-serif font-normal italic tracking-[-0.02em] text-primary">built for real people.</span>
+              <span className="font-serif font-normal italic tracking-[-0.02em] text-primary">made for real people.</span>
             </>
           }
-          intro="Payments, deliveries, meal plans and lessons: products that Nigerians use every day, designed, built and delivered from start to finish."
+          intro="Payments, deliveries, meal plans and lessons: everyday problems, solved with software."
         />
 
         <div className="mt-20 space-y-24 sm:space-y-32">
@@ -44,11 +44,10 @@ export default function Projects() {
                         <span>
                           {String(i + 1).padStart(2, "0")} / {String(projects.length).padStart(2, "0")}
                         </span>
-                        <span>{p.tagline}</span>
                       </div>
-                      <p className="font-serif text-[64px] italic leading-[0.9] tracking-[-0.02em] sm:text-[104px]">
+                      <h3 className="font-serif text-[64px] italic leading-[0.9] tracking-[-0.02em] sm:text-[104px]">
                         {p.name}
-                      </p>
+                      </h3>
                       <div className="flex flex-wrap gap-2">
                         {p.platforms.map((pl) => (
                           <span
@@ -66,8 +65,7 @@ export default function Projects() {
 
                 {/* Copy */}
                 <Reveal delay={0.08} className={cn("lg:col-span-5", flip && "lg:order-1")}>
-                  <p className="eyebrow text-primary">{p.tagline}</p>
-                  <h3 className="display mt-3 text-[34px] leading-none sm:text-[42px]">{p.name}</h3>
+                  <p className="display text-[30px] leading-[1.05] sm:text-[38px]">{p.tagline}</p>
                   <p className="mt-5 text-[17px] leading-relaxed text-ink">{p.description}</p>
                   <ul className="mt-6 space-y-3 border-t border-ink/10 pt-6">
                     {p.highlights.map((h) => (
@@ -85,7 +83,8 @@ export default function Projects() {
                       rel="noopener noreferrer"
                       className="group mt-7 inline-flex items-center gap-2 rounded-full border border-ink/15 px-5 py-2.5 text-[14px] font-semibold transition-colors hover:border-ink hover:bg-ink hover:text-paper"
                     >
-                      Visit live site
+                      {p.linkLabel ?? "Visit website"}
+                      <span className="sr-only">: {p.name}</span>
                       <ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
                     </a>
                   )}

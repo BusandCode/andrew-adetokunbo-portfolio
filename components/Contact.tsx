@@ -76,9 +76,8 @@ export default function Contact() {
             </Reveal>
             <Reveal delay={0.1}>
               <p className="mt-8 max-w-md text-[17px] leading-relaxed text-paper/70">
-                Whether you are a founder, a startup or an established organisation, if you would like to
-                build a new product, improve an existing one or turn an idea into a working solution,
-                kindly send me a message. I will revert within 24 hours.
+                A new product, an improvement to an existing one or just an idea: tell me about it and I
+                will reply within 24 hours.
               </p>
             </Reveal>
 
@@ -109,7 +108,7 @@ export default function Contact() {
                   </li>
                 ))}
                 <li className="flex items-center gap-3 py-4 text-[15px] text-paper/60">
-                  <MapPin className="h-4 w-4 text-paper/50" /> Ondo State, Nigeria. Available to work with teams anywhere.
+                  <MapPin className="h-4 w-4 text-paper/50" /> Ondo State, Nigeria. Open to remote teams.
                 </li>
               </ul>
             </Reveal>
@@ -135,7 +134,7 @@ export default function Contact() {
                     </h3>
                     <p className="mt-4 max-w-sm text-[16px] leading-relaxed text-ink-soft">
                       Thank you{sentTo ? `, ${sentTo}` : ""}. Your message has been delivered and I will
-                      revert within 24 hours.
+                      get back to you soon.
                     </p>
                     <button
                       type="button"
@@ -238,7 +237,6 @@ export default function Contact() {
                           </>
                         )}
                       </button>
-                      <p className="text-[12.5px] text-ink-faint">I typically revert within 24 hours.</p>
                     </div>
 
                     {status === "error" && (
@@ -267,7 +265,6 @@ export default function Contact() {
           </p>
           <div className="mt-10 flex flex-col gap-4 font-mono text-[11.5px] uppercase tracking-[0.12em] text-paper/50 sm:flex-row sm:items-center sm:justify-between">
             <span>© {new Date().getFullYear()} BusandCode · Andrew Adetokunbo</span>
-            <span>Made with care in Ondo State, Nigeria 🇳🇬</span>
             <a href="#home" className="transition-colors hover:text-ochre">
               Back to top ↑
             </a>
