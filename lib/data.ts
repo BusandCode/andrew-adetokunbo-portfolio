@@ -221,46 +221,55 @@ export const projects: Project[] = [
   {
     slug: "edamaa",
     name: "Edamaa",
-    tagline: "Ask at the second you get stuck",
+    tagline: "The school day in one place",
     description:
-      "A learning platform for students, tutors and schools, being built around questions pinned to the exact moment in a video.",
+      "A learning platform where students join live lessons, tutors run their own classes, and schools manage timetables, exams and fees.",
     highlights: [
-      "Pinned questions are in development, so a tutor can answer with the context already there.",
-      "Students, tutors and schools each have their own way in.",
+      "Pupils enter a school’s code, and staff approve each one before the timetable appears.",
+      "Live rooms bring video, chat, questions and a raised hand into the browser.",
     ],
-    platforms: ["Web app"],
-    stack: ["React", "TypeScript", "Tailwind CSS", "Framer Motion"],
-    cover: { src: "/projects/edamaa-cover.webp", alt: "Edamaa home page: Ask your question the moment it happens" },
-    phone: { src: "/projects/edamaa-phone.webp", alt: "Edamaa website on a phone", phone: true },
+    platforms: ["Web app", "REST API"],
+    stack: ["React", "TypeScript", "Tailwind CSS", "Framer Motion", "NestJS", "PostgreSQL", "Prisma", "Supabase"],
+    cover: { src: "/projects/edamaa-home.webp", alt: "Edamaa home page: Ask your question the moment it happens" },
+    phone: { src: "/projects/edamaa-home-phone.webp", alt: "Edamaa website on a phone", phone: true },
     links: [
       { label: "Visit website", href: "https://edamaa.vercel.app/" },
     ],
     theme: { bg: "#3A0CA3", fg: "#F5F0E6", pattern: "eleko" },
     study: {
-      role: "Interface and animations, with Hurkify Technology",
-      status: "Website live, platform in development",
+      role: "Interface, API and database",
+      status: "Live, still in development",
       problem:
-        "Watching a lesson alone, you lose the thread at one particular second. By the time you find someone to ask, you have to explain the lesson before you can explain the question.",
+        "A lesson happens in one app, the assignment arrives in a chat, and the fee reminder is on paper. Students miss things, and the office spends its time chasing them.",
       parts: [
         {
-          title: "The timeline carries the question",
-          body: "The lesson’s time bar is the main idea, so the home page opens with it. Pinning a real question to it is the feature being built next.",
+          title: "What’s next, first",
+          body: "A student opens Edamaa to the class happening now, with one button to walk in. Everything else due this week lines up below by day.",
           shots: [
-            { src: "/projects/edamaa-courses.webp", alt: "Edamaa subjects, from backend development to astronomy" },
+            { src: "/projects/edamaa-student.webp", alt: "Student home showing a live biology class and the week ahead" },
           ],
         },
         {
-          title: "Three doors, one platform",
-          body: "Students, independent tutors and schools need different things from their first minute. The sign-up page asks who you are and takes you to the right form.",
+          title: "Nobody walks in uninvited",
+          body: "Each school or tutor has a join code. Entering it only sends a request; the owner checks the name, corrects the class if needed, then approves. The server applies that decision to the timetable and class messages.",
           shots: [
-            { src: "/projects/edamaa-signup.webp", alt: "Edamaa sign-up choices for students, tutors and schools" },
+            { src: "/projects/edamaa-requests.webp", alt: "School page with a join code and student requests waiting for approval" },
+          ],
+        },
+        {
+          title: "Three doors at sign-up",
+          body: "Learners, independent tutors and administrators need different things from their first minute. Picking a door leads to a short form with only the questions that matter to them.",
+          shots: [
+            { src: "/projects/edamaa-doors.webp", alt: "Edamaa sign-up with a door each for students, tutors and schools" },
           ],
         },
       ],
       results: [
-        "The website is live, with layouts for phones and desktops.",
-        "Reusable screens and motion built from the design files.",
+        "Every screen redesigned for phones and desktops.",
+        "Automated tests check that one school cannot open another’s student list.",
+        "Repeated guesses at a join code are blocked.",
       ],
+      next: "Pin a question to the exact second of a recorded lesson.",
     },
   },
   {
