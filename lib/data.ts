@@ -72,7 +72,7 @@ export const projects: Project[] = [
     ],
     theme: { bg: "#B5532E", fg: "#F5F0E6", pattern: "sun" },
     study: {
-      role: "Both mobile apps, the web admin and the database",
+      role: "Sole full-stack engineer, for Silver Group",
       status: "Website live",
       problem:
         "Getting dinner, sending out laundry and planning meals usually means separate chats and separate payments. For the kitchen or laundry on the other end, it means orders kept in someone’s head.",
@@ -101,7 +101,7 @@ export const projects: Project[] = [
         },
       ],
       results: [
-        "Three products run on one shared database.",
+        "Customer app, business app, web admin and database, all delivered by one engineer.",
         "Payments are confirmed on the server through Flutterwave.",
         "Budget, order and withdrawal steps are all handled in the app.",
       ],
@@ -127,7 +127,7 @@ export const projects: Project[] = [
     ],
     theme: { bg: "#1C2752", fg: "#F5F0E6", pattern: "rings" },
     study: {
-      role: "Sole full-stack engineer",
+      role: "Sole full-stack engineer, for Silver Group",
       status: "Website live, code private",
       problem:
         "A tricycle can earn its owner a living, but the full price is hard to raise at once. The seller, in turn, needs to know who is buying and which payments are still due.",
@@ -341,10 +341,10 @@ export const jobs: Job[] = [
     company: "Aurelius Ltd (Silver Group)",
     dates: "May 2026 – Nov 2026",
     points: [
-      "Owned Clune from architecture to production support: buyer app, admin panel, API and database.",
-      "Designed the instalment-financing system, with a single payment-status lifecycle and approval workflows.",
+      "Owned Clune and Hemera from architecture to production support: five apps and admin panels, with the databases behind them.",
+      "Designed Clune's instalment-financing system, with a single payment-status lifecycle and approval workflows.",
       "Set up role-based access control for more than ten kinds of staff.",
-      "Integrated Paystack, wallet payments, Dojah KYC and push notifications.",
+      "Integrated Paystack, Flutterwave, wallet payments, Dojah KYC and push notifications.",
       "Ran releases with EAS Build and over-the-air updates; hosted the server on Render.",
       "Fixed production issues such as schema drift, SQL constraint violations and payment race conditions.",
     ],
