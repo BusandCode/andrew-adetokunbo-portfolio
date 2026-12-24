@@ -105,7 +105,7 @@ export const projects: Project[] = [
         "Payments are confirmed on the server through Flutterwave.",
         "Budget, order and withdrawal steps are all handled in the app.",
       ],
-      next: "Add the App Store and Google Play links to the website.",
+      next: "Publish the apps to the App Store and Google Play.",
     },
   },
   {
@@ -345,7 +345,7 @@ export const jobs: Job[] = [
       "Designed Clune's instalment-financing system, with a single payment-status lifecycle and approval workflows.",
       "Set up role-based access control for more than ten kinds of staff.",
       "Integrated Paystack, Flutterwave, wallet payments, Dojah KYC and push notifications.",
-      "Ran releases with EAS Build and over-the-air updates; hosted the server on Render.",
+      "Sent out test builds with EAS Build; hosted the server on Render.",
       "Fixed production issues such as schema drift, SQL constraint violations and payment race conditions.",
     ],
   },

@@ -4,7 +4,7 @@ import { useState } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { AnimatePresence, motion } from "framer-motion";
-import { ArrowUpRight, Check, Github, Linkedin, Loader2, Mail, MapPin } from "lucide-react";
+import { ArrowUpRight, Check, Github, Linkedin, Loader2, Mail, MapPin, Twitter } from "lucide-react";
 import { Adire } from "@/components/Adire";
 import { Reveal } from "@/components/Reveal";
 import { contactSchema, projectTypes, type ContactValues } from "@/lib/validations/contact";
@@ -91,6 +91,7 @@ export default function Contact() {
                     label: "linkedin.com/in/andrew-adetokunbo",
                     href: "https://www.linkedin.com/in/andrew-adetokunbo/",
                   },
+                  { icon: Twitter, label: "@Adetokunbo30664", href: "https://x.com/Adetokunbo30664" },
                 ].map(({ icon: Icon, label, href }) => (
                   <li key={href}>
                     <a

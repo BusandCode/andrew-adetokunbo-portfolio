@@ -16,12 +16,13 @@ const host = process.env.VERCEL_PROJECT_PRODUCTION_URL;
 
 export const metadata: Metadata = {
   metadataBase: new URL(host ? `https://${host}` : "http://localhost:3000"),
-  title: "Andrew Adetokunbo — Software Engineer • Full stack",
+  title: "Andrew Adetokunbo — Software Engineer | Full-Stack & Mobile Developer",
   description:
-    "I design, build and release apps, websites and the APIs behind them. See Hemera, Clune, Movana and more.",
+    "I build web and mobile applications with a strong focus on performance, intuitive user experiences, and solving real-world problems.",
   openGraph: {
-    title: "Andrew Adetokunbo — Software Engineer • Full stack",
-    description: "Apps, websites and the APIs behind them, taken from idea to release.",
+    title: "Andrew Adetokunbo — Software Engineer | Full-Stack & Mobile Developer",
+    description:
+      "I build web and mobile applications with a strong focus on performance, intuitive user experiences, and solving real-world problems.",
     images: ["/busandcode.jpeg"],
   },
 };

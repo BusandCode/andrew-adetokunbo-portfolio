@@ -22,7 +22,7 @@ export default function Hero() {
           <div className="lg:col-span-7">
             <motion.p {...up(0)} className="eyebrow flex flex-wrap items-center gap-3 text-ink-faint">
               <span className="rounded-full border border-primary/25 bg-primary-light px-3 py-1 text-primary">
-                Software Engineer • Full stack
+                Software Engineer | Full-Stack &amp; Mobile Developer
               </span>
             </motion.p>
 
@@ -35,10 +35,17 @@ export default function Hero() {
               <span className="text-ochre">.</span>
             </motion.h1>
 
-            <motion.p {...up(0.16)} className="mt-7 max-w-[34rem] text-[17.5px] leading-relaxed text-ink-soft">
-              From the first sketch to the final release, I handle the whole job: the screens people
-              tap, the APIs behind them and the databases underneath.
-            </motion.p>
+            <motion.div {...up(0.16)} className="mt-7 max-w-[34rem] space-y-4 text-[17.5px] leading-relaxed text-ink-soft">
+              <p>
+                I’m Andrew Adetokunbo, a Software Engineer passionate about turning ideas into practical,
+                scalable digital products. I build web and mobile applications with a strong focus on
+                performance, intuitive user experiences, and solving real-world problems.
+              </p>
+              <p>
+                Beyond writing code, I understand product thinking and business needs, allowing me to
+                bridge the gap between technology and meaningful solutions.
+              </p>
+            </motion.div>
 
             <motion.div {...up(0.24)} className="mt-10 flex flex-wrap items-center gap-3">
               <a

@@ -19,7 +19,7 @@ const principles = [
 ];
 
 const stats = [
-  { value: "4", label: "Mobile apps built and shipped" },
+  { value: "4", label: "Mobile apps built" },
   { value: "10+", label: "Admin roles behind one RBAC system" },
   { value: "5", label: "Products featured below" },
   { value: "3", label: "Payment & KYC providers integrated" },
@@ -54,7 +54,7 @@ export default function About() {
             </p>
             <p>
               A normal week might include turning a Figma file into working screens, connecting a payment
-              provider, tracking down a stubborn production bug and sending an update to users&apos; phones.
+              provider and tracking down a stubborn production bug.
             </p>
           </Reveal>
         </div>
