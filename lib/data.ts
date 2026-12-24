@@ -219,8 +219,8 @@ export const projects: Project[] = [
     },
   },
   {
-    slug: "ekoyara",
-    name: "Ekoyara",
+    slug: "kilasroom",
+    name: "Kilasroom",
     tagline: "Every class gets its own door",
     description:
       "A teaching platform for tutors who work on their own. Each class is a private room with its lessons, homework, quizzes and students inside.",
@@ -230,8 +230,8 @@ export const projects: Project[] = [
     ],
     platforms: ["Web app", "3D website"],
     stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Three.js", "Supabase", "PostgreSQL", "Cloudflare R2", "Zod", "Vitest"],
-    cover: { src: "/projects/ekoyara-cover.webp", alt: "Ekoyara home page: Every class gets its own door, beside a 3D corridor of classrooms" },
-    phone: { src: "/projects/ekoyara-phone.webp", alt: "Ekoyara website on a phone", phone: true },
+    cover: { src: "/projects/kilasroom-cover.webp", alt: "Kilasroom home page: Every class gets its own door, beside a 3D corridor of classrooms" },
+    phone: { src: "/projects/kilasroom-phone.webp", alt: "Kilasroom website on a phone", phone: true },
     links: [
       { label: "Visit website", href: "https://ekoyara.vercel.app/" },
     ],
@@ -246,22 +246,22 @@ export const projects: Project[] = [
           title: "The tutor stands at the door",
           body: "A class code only sends a request. The tutor sees the name and lets the student in, or doesn’t. The database checks that decision each time a lesson, a file or a mark is opened.",
           shots: [
-            { src: "/projects/ekoyara-requests.webp", alt: "Class page with two students waiting to join and three already approved" },
+            { src: "/projects/kilasroom-requests.webp", alt: "Class page with two students waiting to join and three already approved" },
           ],
         },
         {
           title: "Ask at the exact second",
           body: "A student pauses a recorded lesson and asks about that moment. The tutor’s answer then appears under the video whenever playback reaches it, and the student carries on from where they stopped.",
           shots: [
-            { src: "/projects/ekoyara-question.webp", alt: "A recorded lesson about the heart with a tutor’s answer under the video" },
+            { src: "/projects/kilasroom-question.webp", alt: "A recorded lesson about the heart with a tutor’s answer under the video" },
           ],
         },
         {
           title: "Walk in before you sign up",
           body: "Scrolling the home page takes visitors down a 3D corridor and through a door into the classroom. The words load first, and slower phones get a still picture instead.",
           shots: [
-            { src: "/projects/ekoyara-door.webp", alt: "A yellow door opening into a 3D classroom" },
-            { src: "/projects/ekoyara-classroom.webp", alt: "Inside the 3D classroom, with Ẹ káàbọ̀, Yoruba for welcome, on the board" },
+            { src: "/projects/kilasroom-door.webp", alt: "A yellow door opening into a 3D classroom" },
+            { src: "/projects/kilasroom-classroom.webp", alt: "Inside the 3D classroom, with Ẹ káàbọ̀, Yoruba for welcome, on the board" },
           ],
         },
       ],
