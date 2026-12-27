@@ -53,115 +53,6 @@ export interface SkillGroup {
 // Each project also has its own page at /work/<slug>, built from `study`.
 export const projects: Project[] = [
   {
-    slug: "hemera",
-    name: "Hemera",
-    tagline: "Food, laundry and meal plans",
-    description:
-      "One app for dinner, clean clothes and next week’s meals, with a second app for the kitchens and laundries that do the work.",
-    highlights: [
-      "Customers order food, book a laundry pickup or plan meals around a budget.",
-      "Vendors accept orders, follow each step and withdraw their earnings.",
-    ],
-    platforms: ["Customer app", "Business app", "Web admin"],
-    stack: ["React Native (Expo)", "TypeScript", "Next.js", "Supabase", "Flutterwave"],
-    cover: { src: "/projects/hemera-cover.webp", alt: "Hemera home page: Dinner, laundry and next week’s meals. One app." },
-    phone: { src: "/projects/hemera-phone.webp", alt: "Hemera website on a phone", phone: true },
-    links: [
-      { label: "Visit website", href: "https://hemeraweb.vercel.app/" },
-      { label: "View code", href: "https://github.com/BusandCode/hemera" },
-    ],
-    theme: { bg: "#B5532E", fg: "#F5F0E6", pattern: "sun" },
-    study: {
-      role: "Sole full-stack engineer, for Silver Group",
-      status: "Website live",
-      problem:
-        "Getting dinner, sending out laundry and planning meals usually means separate chats and separate payments. For the kitchen or laundry on the other end, it means orders kept in someone’s head.",
-      parts: [
-        {
-          title: "Food and laundry move differently",
-          body: "A meal is cooked, then collected. Laundry has to be collected first, washed, then taken back. Each has its own set of steps, and the customer and the vendor follow the same ones.",
-          shots: [
-            { src: "/projects/hemera-echop.webp", alt: "Hemera food ordering section" },
-            { src: "/projects/hemera-ewash.webp", alt: "Hemera laundry section" },
-          ],
-        },
-        {
-          title: "Meal plans begin with a budget",
-          body: "People rarely know how many meals they want, but they know what they can spend. You enter an amount and what you won’t eat, and the app shows how many meals it brings.",
-          shots: [
-            { src: "/projects/hemera-eplan.webp", alt: "Hemera meal plan setup" },
-          ],
-        },
-        {
-          title: "A separate app for vendors",
-          body: "Kitchens and laundries register, get verified, list what they sell and answer new orders in Hemera Business. Staff approve them from the web admin, where each person gets only the permissions they need.",
-          shots: [
-            { src: "/projects/hemera-business.webp", alt: "Hemera Business app for vendors" },
-          ],
-        },
-      ],
-      results: [
-        "Customer app, business app, web admin and database, all delivered by one engineer.",
-        "Payments are confirmed on the server through Flutterwave.",
-        "Budget, order and withdrawal steps are all handled in the app.",
-      ],
-      next: "Publish the apps to the App Store and Google Play.",
-    },
-  },
-  {
-    slug: "clune",
-    name: "Clune",
-    tagline: "Buy a tricycle in instalments",
-    description:
-      "A shop for tricycles and e-bikes where the buyer can pay half first and spread the rest over 4, 6 or 12 months.",
-    highlights: [
-      "Flex Pay handles the deposit, the monthly balance and the approval.",
-      "Twelve staff roles, each limited to its own part of the admin.",
-    ],
-    platforms: ["Buyer app", "Admin panel", "REST API"],
-    stack: ["React Native (Expo)", "React", "TypeScript", "Node.js", "Express", "PostgreSQL", "Paystack", "Dojah"],
-    cover: { src: "/projects/clune-cover.webp", alt: "Clune home page: Own your keke. Pay half now, the rest monthly." },
-    phone: { src: "/projects/clune-phone.webp", alt: "Clune website on a phone", phone: true },
-    links: [
-      { label: "Visit website", href: "https://clune-ten.vercel.app/" },
-    ],
-    theme: { bg: "#1C2752", fg: "#F5F0E6", pattern: "rings" },
-    study: {
-      role: "Sole full-stack engineer, for Silver Group",
-      status: "Website live, code private",
-      problem:
-        "A tricycle can earn its owner a living, but the full price is hard to raise at once. The seller, in turn, needs to know who is buying and which payments are still due.",
-      parts: [
-        {
-          title: "Look around before signing papers",
-          body: "Anyone can browse and pay in full without an identity check. Verification is asked for only when a buyer chooses to spread the cost.",
-          shots: [
-            { src: "/projects/clune-vehicles.webp", alt: "Tricycles and scooters on the Clune website" },
-          ],
-        },
-        {
-          title: "The whole cost, up front",
-          body: "Buyers see the deposit, the monthly amount and every fee before they commit. Behind it, one payment status follows the order from awaiting deposit to fully paid, so the app and the admin never disagree.",
-          shots: [
-            { src: "/projects/clune-flex.webp", alt: "Flex Pay calculator showing deposit and monthly payment" },
-          ],
-        },
-        {
-          title: "Charging as a subscription",
-          body: "Electric riders can subscribe to E-Charge by the month, get a station code and see each charge logged.",
-          shots: [
-            { src: "/projects/clune-echarge.webp", alt: "E-Charge subscription section" },
-          ],
-        },
-      ],
-      results: [
-        "Buyer app, admin panel, API and database, all delivered by one engineer.",
-        "Paystack payments, wallet top-ups and Dojah identity checks connected.",
-        "Payment race conditions and database errors found and fixed in production.",
-      ],
-    },
-  },
-  {
     slug: "movana",
     name: "Movana",
     tagline: "Delivery work for riders",
@@ -342,8 +233,8 @@ export const jobs: Job[] = [
     company: "Aurelius Ltd (Silver Group)",
     dates: "May 2026 – Nov 2026",
     points: [
-      "Owned Clune and Hemera from architecture to production support: five apps and admin panels, with the databases behind them.",
-      "Designed Clune's instalment-financing system, with a single payment-status lifecycle and approval workflows.",
+      "Built Hemera as the only engineer.",
+      "Designed payment systems with a single payment-status lifecycle and approval workflows.",
       "Set up role-based access control for more than ten kinds of staff.",
       "Integrated Paystack, Flutterwave, wallet payments, Dojah KYC and push notifications.",
       "Sent out test builds with EAS Build; hosted the server on Render.",

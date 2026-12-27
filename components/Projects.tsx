@@ -22,7 +22,7 @@ export default function Projects() {
               <span className="font-serif font-normal italic tracking-[-0.02em] text-primary">made for real people.</span>
             </>
           }
-          intro="Payments, deliveries, meal plans and lessons: everyday problems, solved with software."
+          intro="Deliveries, lessons and business websites: everyday problems, solved with software."
         />
 
         <div className="mt-20 space-y-24 sm:space-y-36">

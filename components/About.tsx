@@ -21,7 +21,7 @@ const principles = [
 const stats = [
   { value: "4", label: "Mobile apps built" },
   { value: "10+", label: "Admin roles behind one RBAC system" },
-  { value: "5", label: "Products featured below" },
+  { value: "3", label: "Products featured below" },
   { value: "3", label: "Payment & KYC providers integrated" },
 ];
 
@@ -44,9 +44,8 @@ export default function About() {
           <div className="hidden md:col-span-4 md:block" />
           <Reveal className="space-y-5 text-[17px] leading-relaxed text-ink-soft md:col-span-8 lg:col-span-7">
             <p>
-              I like owning a product <span className="text-ink">end to end</span>. On Clune and Hemera, both for
-              Silver Group, I was the only engineer, handling everything from the first database table to the
-              finished apps.
+              I like owning a product <span className="text-ink">end to end</span>, from the first database
+              table to the finished app.
             </p>
             <p>
               These days I am building an <span className="text-ink">AI-powered career-guidance platform</span>{" "}
