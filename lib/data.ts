@@ -233,7 +233,7 @@ export const jobs: Job[] = [
     company: "Aurelius Ltd (Silver Group)",
     dates: "May 2026 – Nov 2026",
     points: [
-      "Built Hemera as the only engineer.",
+      "Built Clune and Hemera as the only engineer.",
       "Designed payment systems with a single payment-status lifecycle and approval workflows.",
       "Set up role-based access control for more than ten kinds of staff.",
       "Integrated Paystack, Flutterwave, wallet payments, Dojah KYC and push notifications.",
