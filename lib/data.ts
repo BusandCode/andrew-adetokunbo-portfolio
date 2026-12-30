@@ -55,58 +55,77 @@ export const projects: Project[] = [
   {
     slug: "movana",
     name: "Movana",
-    tagline: "Delivery work for riders",
+    tagline: "Parcel delivery, from order to payout",
     description:
-      "A rider app that shows what a job pays before it is accepted, then guides the rider from pickup to proof of delivery.",
+      "I built one phone app for customers and riders, a website where businesses send parcels, an admin website, and the server behind them.",
     highlights: [
-      "A code from the customer and a photo complete each delivery.",
-      "The website lets visitors try a delivery in a 3D city.",
+      "One app shows each person the right screens, for sending or for riding.",
+      "Paystack payments, live tracking and a delivery code run through one API.",
     ],
-    platforms: ["Rider app", "API", "3D website"],
-    stack: ["React Native (Expo)", "TypeScript", "NestJS", "PostgreSQL", "Prisma", "Three.js"],
+    platforms: ["Customer and rider app", "Business website", "Admin website", "API"],
+    stack: ["React Native (Expo)", "React", "TypeScript", "NestJS", "PostgreSQL", "Prisma", "Socket.IO", "Paystack", "Three.js"],
     cover: { src: "/projects/movana-cover.webp", alt: "Movana home page with a 3D lagoon city and a phone" },
-    phone: { src: "/projects/movana-phone.webp", alt: "Movana Rider dashboard with an active delivery", phone: true },
+    phone: { src: "/projects/movana-app-rider.webp", alt: "Movana app for a rider, with an active delivery and a new offer", phone: true },
     links: [
       { label: "Try a delivery", href: "https://movana-web-snowy.vercel.app/" },
-      { label: "View code", href: "https://github.com/BusandCode/movana-rider" },
+      { label: "Business website", href: "https://movana-business-seven.vercel.app/" },
+      { label: "View code", href: "https://github.com/BusandCode/movana" },
     ],
     theme: { bg: "#0A0F3D", fg: "#F5F0E6", pattern: "zigzag" },
     study: {
-      role: "Rider app, API and website",
-      status: "Website live, app in development",
+      role: "Mobile app, websites and API",
+      status: "Rider and business websites online, app in development",
       problem:
-        "A rider on the road needs three answers quickly: where to go, what it pays and how to show the parcel arrived. Calls and messages scatter them.",
+        "A delivery involves a sender, a rider and someone to settle problems. Calls and messages scatter the details, so I gave each of them a clear view of the same job.",
       parts: [
         {
-          title: "One job, one screen",
-          body: "Pickup, drop-off, package and pay sit together, with a call button beside each contact. A timeline shows every step already done and what comes next.",
+          title: "One app, two roles",
+          body: "I joined the customer and rider apps into one Expo app. People choose how they will use Movana when they sign up, and the server checks that role on every request.",
           shots: [
-            { src: "/projects/movana-detail.webp", alt: "Movana delivery details with progress timeline", phone: true },
-            { src: "/projects/movana-proof.webp", alt: "Movana proof of delivery screen", phone: true },
-            { src: "/projects/movana-earnings.webp", alt: "Movana earnings screen", phone: true },
+            { src: "/projects/movana-app-welcome.webp", alt: "Movana app asking whether you want to send parcels or deliver and earn", phone: true },
+            { src: "/projects/movana-app-customer.webp", alt: "Movana app for a customer, with a parcel on the way", phone: true },
+            { src: "/projects/movana-app-delivered.webp", alt: "A finished delivery in the Movana app, with the rider and the price", phone: true },
+          ],
+        },
+        {
+          title: "From offer to payout",
+          body: "I built the rider’s whole job: the pay shown before accepting, calls and directions, a code and photo at the door, then earnings they can withdraw to their bank.",
+          shots: [
+            { src: "/projects/movana-app-job.webp", alt: "Rider’s delivery details with pickup, drop-off and contact buttons", phone: true },
+            { src: "/projects/movana-app-rider.webp", alt: "Rider home with today’s earnings and an active delivery", phone: true },
+            { src: "/projects/movana-app-earnings.webp", alt: "Rider earnings with a balance ready to withdraw", phone: true },
+          ],
+        },
+        {
+          title: "A website for businesses",
+          body: "I built a React website where shops save their addresses, see the price first, pay through Paystack and follow every parcel. It uses the same server, riders and prices as the app.",
+          shots: [
+            { src: "/projects/movana-business-home.webp", alt: "Movana Business overview with counts and deliveries going on now" },
+            { src: "/projects/movana-business-send.webp", alt: "Movana Business form for sending a parcel, with the price beside it" },
+          ],
+        },
+        {
+          title: "An admin website to run it",
+          body: "I built the tools to approve riders and businesses, watch deliveries, and handle refunds and withdrawals. Every decision an admin makes is recorded. All these screens show sample data.",
+          shots: [
+            { src: "/projects/movana-admin-deliveries.webp", alt: "Movana Admin list of deliveries going on, with riders and prices" },
+            { src: "/projects/movana-admin-businesses.webp", alt: "Movana Admin list of businesses waiting for approval" },
           ],
         },
         {
           title: "Try it before you download it",
-          body: "The website is a small playable delivery. You go online, accept an offer and watch the vehicle ride out, jump an opening bridge and hand over the parcel.",
+          body: "I made the rider website a small playable delivery in Three.js. You go online, accept an offer and watch the vehicle ride out, jump an opening bridge and hand over the parcel.",
           shots: [
             { src: "/projects/movana-jump.webp", alt: "A rider jumping the bridge at night on the Movana website" },
           ],
         },
-        {
-          title: "What could a week bring?",
-          body: "Riders pick their days and an average fee, and falling parcels stack up into a weekly figure. The page says clearly that it is an estimate.",
-          shots: [
-            { src: "/projects/movana-plan.webp", alt: "Weekly earnings planner on the Movana website" },
-          ],
-        },
       ],
       results: [
-        "The app covers sign-up, documents, bank details, deliveries and earnings.",
+        "Customers, riders, businesses and admins all work from one API.",
+        "Server tests cover the main journeys, including payment, delivery and refunds.",
         "Anyone can test the delivery flow in a browser, on a laptop or a phone.",
-        "Visitors can turn the animations off.",
       ],
-      next: "Share the rider’s live position on the map.",
+      next: "Sending many parcels at once from a spreadsheet.",
     },
   },
   {
