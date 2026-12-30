@@ -69,7 +69,6 @@ export const projects: Project[] = [
     links: [
       { label: "Try a delivery", href: "https://movana-web-snowy.vercel.app/" },
       { label: "Business website", href: "https://movana-business-seven.vercel.app/" },
-      { label: "View code", href: "https://github.com/BusandCode/movana" },
     ],
     theme: { bg: "#0A0F3D", fg: "#F5F0E6", pattern: "zigzag" },
     study: {
@@ -199,7 +198,6 @@ export const projects: Project[] = [
     phone: { src: "/projects/hurkify-phone.webp", alt: "Hurkify website on a phone", phone: true },
     links: [
       { label: "Visit website", href: "https://hurkifytechologylimited.com" },
-      { label: "View code", href: "https://github.com/BusandCode/hurkify-technology-limited" },
     ],
     theme: { bg: "#15120E", fg: "#F5F0E6", pattern: "lattice" },
     study: {
